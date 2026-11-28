@@ -1,0 +1,992 @@
+{
+  "laws": [
+    {
+      "id": "LAW-CN-SOFTWARE-008",
+      "title": "计算机软件保护条例（2013修订）",
+      "shortTitle": "计算机软件保护条例",
+      "jurisdiction": "中国大陆",
+      "jurisdictionDetail": "中华人民共和国",
+      "level": "行政法规",
+      "articleNumber": "第八条",
+      "provisionText": "第八条 软件著作权人享有下列各项权利： （一）发表权，即决定软件是否公之于众的权利； （二）署名权，即表明开发者身份，在软件上署名的权利； （三）修改权，即对软件进行增补、删节，或者改变指令、语句顺序的权利； （四）复制权，即将软件制作一份或者多份的权利； （五）发行权，即以出售或者赠与方式向公众提供软件的原件或者复制件的权利； （六）出租权，即有偿许可他人临时使用软件的权利，但是软件不是出租的主要标的的除外； （七）信息网络传播权，即以有线或者无线方式向公众提供软件，使公众可以在其个人选定的时间和地点获得软件的权利； （八）翻译权，即将原软件从一种自然语言文字转换成另一种自然语言文字的权利； （九）应当由软件著作权人享有的其他权利。 软件著作权人可以许可他人行使其软件著作权，并有权获得报酬。 软件著作权人可以全部或者部分转让其软件著作权，并有权获得报酬。",
+      "summary": "列举软件著作权权项，并明确软件著作权可以许可、转让及取得报酬。",
+      "decisionVersion": "2013年3月1日起施行（2013修订）",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "北大法宝",
+      "sourceUrl": "https://www.pkulaw.com/chl/41841820b1a1b74abdfb.html?way=mcp#tiao_8",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-CN-SOFTWARE-009",
+      "title": "计算机软件保护条例（2013修订）",
+      "shortTitle": "计算机软件保护条例",
+      "jurisdiction": "中国大陆",
+      "jurisdictionDetail": "中华人民共和国",
+      "level": "行政法规",
+      "articleNumber": "第九条",
+      "provisionText": "第九条 软件著作权属于软件开发者，本条例另有规定的除外。 如无相反证明，在软件上署名的自然人、法人或者其他组织为开发者。",
+      "summary": "规定软件著作权归属，并以软件署名建立开发者身份的推定规则。",
+      "decisionVersion": "2013年3月1日起施行（2013修订）",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "北大法宝",
+      "sourceUrl": "https://www.pkulaw.com/chl/41841820b1a1b74abdfb.html?way=mcp#tiao_9",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-OPEN-GPLV3-008",
+      "title": "GNU General Public License, version 3",
+      "shortTitle": "GPLv3",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "全球开源许可",
+      "level": "许可协议",
+      "articleNumber": "第8条",
+      "provisionText": "You may not propagate or modify a covered work except as expressly provided under this License. Any attempt otherwise to propagate or modify it is void, and will automatically terminate your rights under this License (including any patent licenses granted under the third paragraph of section 11).",
+      "summary": "未经许可传播或修改受 GPLv3 保护的作品，行为无效，并自动终止依许可证取得的权利。",
+      "decisionVersion": "GPLv3（2007年6月29日发布）",
+      "currentStatus": "现行许可文本",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "Free Software Foundation 官方许可文本",
+      "sourceUrl": "https://www.gnu.org/licenses/gpl-3.0.en.html#section8",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-UK-CDPA-016",
+      "title": "Copyright, Designs and Patents Act 1988",
+      "shortTitle": "UK CDPA 1988",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "英国",
+      "level": "域外立法",
+      "articleNumber": "Section 16",
+      "provisionText": "(1) The owner of the copyright in a work has, in accordance with the following provisions of this Chapter, the exclusive right to do the following acts in the United Kingdom— (a) to copy the work; (b) to issue copies of the work to the public; (d) to communicate the work to the public; (e) to make an adaptation of the work or do any of the above in relation to an adaptation. (2) Copyright in a work is infringed by a person who without the licence of the copyright owner does, or authorises another to do, any of the acts restricted by the copyright. (3) References in this Part to the doing of an act restricted by the copyright in a work are to the doing of it— (a) in relation to the work as a whole or any substantial part of it, and (b) either directly or indirectly.",
+      "summary": "界定英国著作权排他权、须经许可的实施行为，以及直接或间接涉及作品整体或实质部分时的侵权判断。",
+      "decisionVersion": "Copyright, Designs and Patents Act 1988（裁判时适用文本）",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "UK Legislation（英国官方立法数据库）",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/1988/48/section/16",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-UK-CDPA-017",
+      "title": "Copyright, Designs and Patents Act 1988",
+      "shortTitle": "UK CDPA 1988",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "英国",
+      "level": "域外立法",
+      "articleNumber": "Section 17",
+      "provisionText": "(1) The copying of the work is an act restricted by the copyright in every description of copyright work. (2) Copying in relation to a literary, dramatic, musical or artistic work means reproducing the work in any material form. This includes storing the work in any medium by electronic means. (6) Copying in relation to any description of work includes the making of copies which are transient or are incidental to some other use of the work.",
+      "summary": "规定复制为受著作权控制的行为，并覆盖任何物质形式的再现、电子存储以及临时或附随复制。",
+      "decisionVersion": "Copyright, Designs and Patents Act 1988（裁判时适用文本）",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权",
+        "算法与人工智能"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "UK Legislation（英国官方立法数据库）",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/1988/48/section/17",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-UK-INDUCING-BREACH",
+      "title": "OBG Ltd v Allan [2007] UKHL 21",
+      "shortTitle": "OBG v Allan",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "英国",
+      "level": "判例规则",
+      "articleNumber": "诱导违约规则",
+      "provisionText": "规则摘要：第三人明知合同存在，仍以诱导、劝说或促成行为使合同一方违约，并造成合同相对方损害的，可能承担诱导违约的侵权责任。该责任不以第三人与受害方之间存在合同为前提，但合同权利、违约行为、知情、促成意图和损害均是责任判断的组成部分。",
+      "summary": "确立诱导违约的普通法责任结构，用于约束合同外第三人协助或促成合同违反的行为。",
+      "decisionVersion": "2007年5月2日英国上议院判决",
+      "currentStatus": "现行判例规则",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "British and Irish Legal Information Institute",
+      "sourceUrl": "https://www.bailii.org/uk/cases/UKHL/2007/21.html",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-UK-FIDUCIARY",
+      "title": "Bristol and West Building Society v Mothew [1998] Ch 1",
+      "shortTitle": "Mothew 信义义务规则",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "英国",
+      "level": "判例规则",
+      "articleNumber": "信义义务构成",
+      "provisionText": "规则摘要：信义义务来自一方为他方或代表他方处理事务时形成的信赖与托付关系；其核心义务是忠诚。仅因一方掌握技术能力、控制部分代码或能够影响第三方利益，并不自动产生该关系。",
+      "summary": "要求先识别为他人处理事务的信赖关系，再把忠诚、禁止利益冲突等义务归于该关系。",
+      "decisionVersion": "1996年英格兰上诉法院判决，1998年收载",
+      "currentStatus": "现行判例规则",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "平台责任"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "British and Irish Legal Information Institute",
+      "sourceUrl": "https://www.bailii.org/ew/cases/EWCA/Civ/1996/533.html",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-UK-CONFIDENCE",
+      "title": "Coco v A N Clark (Engineers) Ltd [1969] RPC 41",
+      "shortTitle": "Coco v Clark 保密信息规则",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "英国",
+      "level": "判例规则",
+      "articleNumber": "保密信息三要件",
+      "provisionText": "规则摘要：违反保密信息的责任通常要求三项事实：信息具有必要的保密性质；信息在足以产生保密义务的情形下被提供；未经授权使用了信息并对信息提供者造成不利。三项可分别举证，不因信息与软件或技术有关而自动成立。",
+      "summary": "提供保密性质、保密情势和未经授权使用三项分析框架。",
+      "decisionVersion": "1969年英国衡平法院判决",
+      "currentStatus": "现行判例规则",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权",
+        "数据"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "British and Irish Legal Information Institute",
+      "sourceUrl": "https://www.bailii.org/ew/cases/EWHC/Ch/1968/2.html",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-EU-SOFTWARE-1-2",
+      "title": "Directive 2009/24/EC on the legal protection of computer programs",
+      "shortTitle": "欧盟计算机程序保护指令",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "欧洲联盟",
+      "level": "域外立法",
+      "articleNumber": "Article 1(2)",
+      "provisionText": "Article 1(2) Protection in accordance with this Directive shall apply to the expression in any form of a computer program. Ideas and principles which underlie any element of a computer program, including those which underlie its interfaces, are not protected by copyright under this Directive.",
+      "summary": "保护计算机程序表达，但不保护程序任何要素背后的思想与原则，包括接口背后的思想与原则。",
+      "decisionVersion": "Directive 2009/24/EC（2009年4月23日通过）",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权",
+        "算法与人工智能"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "EUR-Lex 欧盟官方公报",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0024",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-EU-SOFTWARE-5-3",
+      "title": "Directive 2009/24/EC on the legal protection of computer programs",
+      "shortTitle": "欧盟计算机程序保护指令",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "欧洲联盟",
+      "level": "域外立法",
+      "articleNumber": "Article 5(3)",
+      "provisionText": "Article 5(3) The person having a right to use a copy of a computer program shall be entitled, without the authorisation of the rightholder, to observe, study or test the functioning of the program in order to determine the ideas and principles which underlie any element of the program if he does so while performing any of the acts of loading, displaying, running, transmitting or storing the program which he is entitled to do.",
+      "summary": "合法使用者可在有权实施的加载、运行等行为范围内观察、研究或测试程序功能，以确定其思想与原则。",
+      "decisionVersion": "Directive 2009/24/EC（2009年4月23日通过）",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "EUR-Lex 欧盟官方公报",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0024",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-US-COPYRIGHT-106",
+      "title": "Copyright Act, 17 U.S.C. § 106",
+      "shortTitle": "17 U.S.C. § 106",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "美国",
+      "level": "联邦制定法",
+      "articleNumber": "§ 106",
+      "provisionText": "Subject to sections 107 through 122, the owner of copyright under this title has the exclusive rights to do and to authorize any of the following: (1) to reproduce the copyrighted work in copies or phonorecords; (2) to prepare derivative works based upon the copyrighted work; (3) to distribute copies or phonorecords of the copyrighted work to the public by sale or other transfer of ownership, or by rental, lease, or lending; (4) in the case of literary, musical, dramatic, and choreographic works, pantomimes, and motion pictures and other audiovisual works, to perform the copyrighted work publicly; (5) in the case of literary, musical, dramatic, and choreographic works, pantomimes, and pictorial, graphic, or sculptural works, including the individual images of a motion picture or other audiovisual work, to display the copyrighted work publicly; and (6) in the case of sound recordings, to perform the copyrighted work publicly by means of a digital audio transmission.",
+      "summary": "列举美国版权法下的复制、改编、发行、公开表演、展示和数字音频传输等排他权。",
+      "decisionVersion": "现行美国版权法",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "United States Code / govinfo",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap1-sec106.htm",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-US-COPYRIGHT-501",
+      "title": "Copyright Act, 17 U.S.C. § 501",
+      "shortTitle": "17 U.S.C. § 501",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "美国",
+      "level": "联邦制定法",
+      "articleNumber": "§ 501(a)",
+      "provisionText": "(a) Anyone who violates any of the exclusive rights of the copyright owner as provided by sections 106 through 122 or of the author as provided in section 106A(a), or who imports copies or phonorecords into the United States in violation of section 602, is an infringer of the copyright or right of the author, as the case may be.",
+      "summary": "把违反第106条至第122条排他权的行为界定为版权侵权，并建立侵权诉讼的责任入口。",
+      "decisionVersion": "现行美国版权法",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "知识产权"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "United States Code / govinfo",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap5-sec501.htm",
+      "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "LAW-US-DMCA-1202B",
+      "title": "Copyright Act, 17 U.S.C. § 1202(b)",
+      "shortTitle": "17 U.S.C. § 1202(b)",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "美国",
+      "level": "联邦制定法",
+      "articleNumber": "§ 1202(b)",
+      "provisionText": "No person shall, without the authority of the copyright owner or the law— (1) intentionally remove or alter any copyright management information, (2) distribute or import for distribution copyright management information knowing that the copyright management information has been removed or altered without authority of the copyright owner or the law, or (3) distribute, import for distribution, or publicly perform works, copies of works, or phonorecords, knowing that copyright management information has been removed or altered without authority of the copyright owner or the law, knowing, or, with respect to the requirements of paragraph (3), having reasonable grounds to know, that it will induce, enable, facilitate, or conceal an infringement of any right under this title.",
+      "summary": "禁止未经授权故意删除或改变版权管理信息，并在特定知情条件下禁止传播相关信息或已知信息被改变的复制件与作品。",
+      "decisionVersion": "现行美国版权法",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "数据",
+        "知识产权",
+        "算法与人工智能"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "United States Code / govinfo",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap12-sec1202.htm",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "LAW-US-IEEPA-1702",
+      "title": "International Emergency Economic Powers Act, 50 U.S.C. § 1702",
+      "shortTitle": "50 U.S.C. § 1702",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "美国",
+      "level": "联邦制定法",
+      "articleNumber": "§ 1702(a)(1)(B)",
+      "provisionText": "At the times and to the extent specified in section 1701 of this title, the President may, under such regulations as he may prescribe, by means of instructions, licenses, or otherwise— ... (B) investigate, regulate, direct and compel, nullify, void, prevent or prohibit, any acquisition, holding, withholding, use, transfer, withdrawal, transportation, importation or exportation of, or dealing in, or exercising any right, power, or privilege with respect to, or transactions involving, any property in which any foreign country or a national thereof has any interest by any person, or with respect to any property, subject to the jurisdiction of the United States.",
+      "summary": "授权总统在国家紧急状态下对涉及外国或外国国民利益、并受美国管辖的财产采取调查、管制、阻止、禁止交易等经济措施。",
+      "decisionVersion": "现行美国联邦制定法",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "数据",
+        "隐私",
+        "数字行政"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "United States Code / govinfo",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2023-title50/html/USCODE-2023-title50-chap35-sec1702.htm",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "LAW-US-FRCIVP-26C",
+      "title": "Federal Rules of Civil Procedure, Rule 26(c)",
+      "shortTitle": "Fed. R. Civ. P. 26(c)",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "美国",
+      "level": "联邦制定法",
+      "articleNumber": "Rule 26(c)(1)(A)",
+      "provisionText": "During the course of an action, the court may issue any order, as is just, to protect a party or person from annoyance, embarrassment, oppression, or undue burden or expense, including one or more of the following: (A) forbidding the disclosure or discovery.",
+      "summary": "授权法院在诉讼中为保护当事人或其他人免受困扰、尴尬、压迫或不合理负担而发布保护令，包括禁止特定披露或证据开示。",
+      "decisionVersion": "现行《美国联邦民事诉讼规则》",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "数据",
+        "隐私"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "United States Courts",
+      "sourceUrl": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "LAW-US-CA-PENAL-632",
+      "title": "California Penal Code § 632",
+      "shortTitle": "Cal. Penal Code § 632",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "美国加利福尼亚州",
+      "level": "域外立法",
+      "articleNumber": "§ 632(a)",
+      "provisionText": "Every person who, intentionally and without the consent of all parties to a confidential communication, uses an electronic amplifying or recording device to eavesdrop upon or record the confidential communication, whether the communication is carried on among the parties in the presence of one another or by means of a telephone, cellular telephone, or other device, and whether the parties are in the same or different locations, shall be punished by a fine not exceeding two thousand five hundred dollars ($2,500) per violation, or imprisonment in a county jail not exceeding one year, or in the state prison, or by both that fine and imprisonment.",
+      "summary": "禁止未经全部通信当事人同意，以电子设备窃听或记录秘密通信，并设置民事请求所依赖的法定责任基础。",
+      "decisionVersion": "现行《加利福尼亚州刑法典》",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "个人信息",
+        "隐私",
+        "数据"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "California Legislative Information",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=632",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "LAW-US-FRCIVP-12B6",
+      "title": "Federal Rules of Civil Procedure, Rule 12(b)(6)",
+      "shortTitle": "Fed. R. Civ. P. 12(b)(6)",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "美国",
+      "level": "联邦制定法",
+      "articleNumber": "Rule 12(b)(6)",
+      "provisionText": "A party may assert the following defenses by motion: ... failure to state a claim upon which relief can be granted.",
+      "summary": "允许被告以原告未陈述可获救济的请求为由提出驳回动议；裁定的对象是诉状是否达到继续审理门槛。",
+      "decisionVersion": "现行《美国联邦民事诉讼规则》",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "数据",
+        "隐私"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "United States Courts",
+      "sourceUrl": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "LAW-US-VA-UTSA-336",
+      "title": "Virginia Uniform Trade Secrets Act, Va. Code § 59.1-336",
+      "shortTitle": "Va. Code § 59.1-336",
+      "jurisdiction": "域外",
+      "jurisdictionDetail": "美国弗吉尼亚州",
+      "level": "域外立法",
+      "articleNumber": "§ 59.1-336",
+      "provisionText": "“Trade secret” means information, including but not limited to, a formula, pattern, compilation, program, device, method, technique, or process, that: 1. Derives independent economic value, actual or potential, from not being generally known to, and not being readily ascertainable by proper means by, other persons who can obtain economic value from its disclosure or use, and 2. Is the subject of efforts that are reasonable under the circumstances to maintain its secrecy.",
+      "summary": "把商业秘密限定为因非普遍知悉、非容易取得而具有独立经济价值，并受到合理保密措施保护的信息。",
+      "decisionVersion": "现行《弗吉尼亚统一商业秘密法》",
+      "currentStatus": "现行有效",
+      "currentEquivalent": "",
+      "topics": [
+        "开源与软件",
+        "数据",
+        "知识产权",
+        "网络安全"
+      ],
+      "themeId": "open-source-software",
+      "themeName": "开源与软件知识产权",
+      "themeOrder": 8,
+      "sourceLabel": "Code of Virginia",
+      "sourceUrl": "https://law.lis.virginia.gov/vacode/title59.1/chapter26/section59.1-336/",
+      "verifiedAt": "2026-11-22"
+    }
+  ],
+  "applications": {
+    "CAND-CN-29": [
+      {
+        "lawId": "LAW-CN-SOFTWARE-008",
+        "applicationType": "直接适用：软件著作权权项与许可范围",
+        "judgeApplication": "法院先从复制权、修改权、发行权和信息网络传播权确定权利内容，再判断 GPLv3 是否对被告行为作出预先授权。公开源代码没有消灭上述权利；被告只有在遵守许可证条件时，才可主张复制、修改和分发属于获许使用。",
+        "judgeInterpretation": "法院把开源许可证理解为持续有效的著作权许可安排。被诉沙盒功能若作为衍生部分随商业应用整体发布，就必须履行相应开源义务；未履行义务后继续复制和分发，不能再以许可证作为抗辩，而应回到未经许可使用软件作品的责任框架。",
+        "locator": "广州知识产权法院“十年百案”涉互联网和数据权益案例评析，关于开源许可、衍生软件与著作权侵权的裁判理由；原始来源为法院典型案例全文。",
+        "analysis": {
+          "doctrine": "软件著作权法先确认复制、修改、发行和网络传播等排他权，开源许可证再在权利人的授权范围内设定条件。许可证不是放弃权利，而是把原本需要个别谈判的使用方式标准化、附条件地开放。",
+          "framework": "先识别被诉行为落到哪一项排他权，再检查许可证是否覆盖该行为、被告是否满足条件、违反条件是否使授权终止，最后判断停止侵害与赔偿责任。",
+          "caseMapping": "VirtualApp 以 GPLv3 公开，使下游原则上可以复制、修改和分发；但被告把沙盒功能并入商业应用后整体闭源，与许可证要求发生冲突。法院据此否定其继续使用源代码的合法性。",
+          "evaluation": "该路径避免把“公开源代码”误读为“进入公共领域”。它也让开源条件直接进入侵权构成，而不是仅仅成为无法影响著作权责任的道德承诺。",
+          "boundary": "若被诉部分只是与 GPL 程序交换数据、独立部署且不形成衍生作品，结论可能不同；被告仍应就程序独立性、通信方式和代码来源承担具体举证责任。"
+        }
+      }
+    ],
+    "CAND-CN-30": [
+      {
+        "lawId": "LAW-CN-SOFTWARE-008",
+        "applicationType": "直接适用：开源底座与二次开发模块的权利边界",
+        "judgeApplication": "法院没有因底层 OpenWRT 采用 GPLv2 就否定上层新增功能模块的著作权，而是先确认原告对独立创作部分享有复制、修改和发行等权利，再比对被告软件与原告源代码是否实质相似，并审查被告是否证明其所用代码来自合法开源来源。",
+        "judgeInterpretation": "软件著作权保护具体表达，不保护不受保护的底层思想或他人依法开放的部分。开源基础与新增模块可以分层：原告只能就自己形成且受保护的部分主张权利；但被告也不能仅以“项目底座开源”概括否认其对整体闭源分发的责任。",
+        "locator": "最高人民法院（2021）最高法知民终51号裁判理由，人民法院案例库参考案例中关于软件著作权归属、GPLv2 衍生边界与源代码实质相似的论述。",
+        "analysis": {
+          "doctrine": "开源项目的权利分析应当区分上游公共代码、二次开发的独创表达和与开源程序依法联合但不构成衍生的独立模块。权利归属和侵权比对必须以代码与开发事实为对象。",
+          "framework": "先分层识别代码来源，再判断新增部分是否具有独创性，随后以进程、接口、数据结构、链接方式和部署关系判断是否落入 GPL 衍生范围，最后进行源代码实质相似与合法来源抗辩审查。",
+          "caseMapping": "OpenWRT 底座是上游开源基础，原告主张的是网关功能模块；被告无法证明有效隔离，也无法说明被诉代码的合法开源出处，法院因此认定其整体使用与闭源分发侵害原告对新增模块的权利。",
+          "evaluation": "该案把开源与著作权从二选一问题改为分层权利问题：开源并不使所有二次开发成果自动公共化，权利人也只能在其独创贡献范围内获得保护。",
+          "boundary": "若新增程序通过稳定接口独立运行、被告能够追溯每一段代码的开源来源，或者相似部分属于功能、接口规则和通用表达，责任范围应相应收缩。"
+        }
+      }
+    ],
+    "OS-CN-001": [
+      {
+        "lawId": "LAW-CN-SOFTWARE-009",
+        "applicationType": "主体与权属：软件署名推定进入开源治理",
+        "judgeApplication": "法院先以软件登记、GitHub 项目管理和公开署名事实确认某网络公司的开发者与项目管理人地位，再处理贡献者众多、权利人难以逐一确认时的诉讼主体问题。该条提供权属推定，但案件进一步以 GPLv3 的相互许可关系补足贡献代码的授权链条。",
+        "judgeInterpretation": "署名推定不是不可反驳的最终确权。若有证据证明具体贡献者对某段代码享有权利，仍须审查贡献者与项目管理者之间的许可关系；没有相反证据时，登记和署名使项目管理人具备主张权利的现实基础。",
+        "locator": "最高人民法院（2021）最高法知民终2063号“本院认为”关于项目管理人身份、源代码形成作用及贡献者默示同意的说理。",
+        "analysis": {
+          "doctrine": "软件著作权归属以开发事实为基础，以署名和登记建立可操作的身份推定。开源项目的动态贡献结构不能取消权属证明，但可以把贡献行为与许可证中的相互授权结合解释。",
+          "framework": "先看开发、登记和署名，再查贡献者是否就自己提交的代码保留相反权属或明确拒绝项目管理者维权，最后把 GPLv3 的许可关系纳入诉讼资格判断。",
+          "caseMapping": "某网络公司是登记著作权人和项目管理者；贡献者主动向 GPLv3 项目提交代码，且无证据表明其提交内容实质改变权利归属或排除管理者维权，法院因此允许管理者以自身名义起诉。",
+          "evaluation": "该解释降低了对全部贡献者逐一授权的证明负担，同时保留贡献者就权属和收益另行争议的空间，使开源项目维权不至于因参与者持续增加而失去可行性。",
+          "boundary": "若项目管理者并非开发者、删除了许可证，或具体贡献者明确保留权利且从未同意管理者代表维权，署名推定和默示许可不能替代进一步的授权证明。"
+        }
+      },
+      {
+        "lawId": "LAW-OPEN-GPLV3-008",
+        "applicationType": "核心许可：违反条件后的自动终止",
+        "judgeApplication": "法院把 GPLv3 第8条作为附解除条件的直接依据：下游本应按许可证开放源代码，却在整体发布被诉软件时未履行义务。法院认为该行为超出许可证明确授权，导致依 GPLv3 取得的复制和修改权限自动终止，后续使用因而成为未经许可使用。",
+        "judgeInterpretation": "第8条的“自动终止”不是对违约另行施加惩罚，而是明确许可证授权的时间边界。只要违反行为持续，原先依许可证取得的抗辩即消失；权利人可以据此主张著作权侵权，而不必先证明一份独立合同中的违约损害赔偿。",
+        "locator": "最高人民法院（2021）最高法知民终2063号“本院认为”关于 GPLv3 序言、第8条自动终止及附解除条件性质的论述。",
+        "analysis": {
+          "doctrine": "附条件许可把使用者的权利基础与许可证义务绑定。条件未被满足时，不是义务与授权并存，而是授权范围本身不能覆盖该行为。",
+          "framework": "审查被诉行为是否受著作权控制、GPLv3 是否曾提供授权、使用者是否违反许可条件、违反是否落入第8条自动终止，以及权利人是否提出停止侵害和赔偿请求。",
+          "caseMapping": "被诉软件与权利软件源代码实质相似，说明存在复制关系；被告未开放相应源代码，违反 GPLv3 的再分发条件；法院据第8条认定许可终止，继而支持侵权责任。",
+          "evaluation": "该解释让开源许可证具有可执行的著作权效果，也提醒企业不能把“代码来自 GitHub”当成永久免责凭证。合规状态必须按版本、分发方式和履行行为持续判断。",
+          "boundary": "第8条还包含停止侵权后恢复许可的机制。案件并未支持“一次违约即永久剥夺使用资格”的无限外推；若使用者及时停止并满足恢复条件，授权状态需依许可证全文重新判断。"
+        }
+      }
+    ],
+    "OS-CN-002": [
+      {
+        "lawId": "LAW-CN-SOFTWARE-008",
+        "applicationType": "直接适用：独立程序的权项与侵权判断",
+        "judgeApplication": "法院把原告明确主张的后端代码作为权利客体，分别审查复制、修改和网络传播行为。前端代码使用 GPL 开源代码这一事实，只有在后端也落入同一许可客体时才能成为抗辩；若后端是独立程序，仍需就复制后端代码取得著作权人的许可。",
+        "judgeInterpretation": "判断 GPL 是否约束后端，不能只看前后端是否交换数据。展示方式、技术分工、分别打包部署和程序独立运行等事实共同决定许可客体范围。相互联合的独立程序不等同于衍生程序。",
+        "locator": "最高人民法院（2019）最高法知民终663号“本院认为”关于前端与后端分别打包部署、独立运行及 GPL“传染性”边界的论述。",
+        "analysis": {
+          "doctrine": "著作权保护具体程序表达，GPL 则只约束许可证所指的受保护程序、修订版和衍生程序。程序之间可以协作，但协作关系不会自动把所有组件合并成一个作品。",
+          "framework": "先界定权利人选择主张的代码范围，再以进程、打包、部署、调用方式和内部结构判断是否形成衍生关系，最后分别评价未经许可复制与开源抗辩。",
+          "caseMapping": "网站前端使用 GPL 代码，后端负责服务端逻辑，二者可以分别打包部署。原告仅以后端代码主张权利；被告未能证明后端是前端修订版或衍生程序，因此不能要求后端整体适用 GPL。",
+          "evaluation": "该案给出了“网络交互不等于传染”的清晰边界，也避免把前端公开当成复制后端代码的概括许可。技术架构与权利客体在裁判中保持一致。",
+          "boundary": "若前后端共享核心源代码、以同一构建产物发布，或后端直接嵌入并修改 GPL 模块，独立程序的结论可能改变；单纯存在 API 或数据交换仍不足以决定。"
+        }
+      },
+      {
+        "lawId": "LAW-CN-SOFTWARE-024",
+        "applicationType": "责任规范：未经许可复制与网络传播",
+        "judgeApplication": "在确认后端代码未获许可后，法院依该条审查被告是否复制或部分复制软件，以及是否向公众发行或通过网络提供软件。责任成立以权利软件与后端代码的对应关系为基础，GPL 只排除其实际覆盖的客体。",
+        "judgeInterpretation": "前端开源不构成对后端复制行为的默示许可；“后端不能主张 GPL 抗辩”本身就意味着后端复制缺少合法授权。法院据此支持停止侵害、赔偿损失和消除影响的民事责任。",
+        "locator": "最高人民法院（2019）最高法知民终663号对后端代码复制、未经许可使用及民事责任的处理。",
+        "analysis": {
+          "doctrine": "软件侵权责任围绕具体复制、发行和传播行为展开。开源抗辩必须先证明抗辩客体与许可证客体同一，再证明被告遵守了许可条件。",
+          "framework": "依次核对权利客体、被诉代码、复制关系、行为主体、许可抗辩和责任方式。开源事实只能影响第二步至第四步，不能直接推翻后端代码的权属。",
+          "caseMapping": "法院确定原告权利范围为后端代码，被告未获许可使用后端代码；前端采用 GPL 代码与后端复制分属不同客体，故不构成免责。",
+          "evaluation": "将权属、许可与责任分层后，案件不再被“开源软件具有传染性”的笼统口号带走，而是回到被告实际复制了哪一段代码。",
+          "boundary": "若原告将后端代码一并纳入 GPL 发布，或被告能够证明后端自身来自合法 GPL 来源并履行条件，则第24条的未经许可要件可能不成立。"
+        }
+      }
+    ],
+    "OS-CN-007": [
+      {
+        "lawId": "LAW-CN-SOFTWARE-008",
+        "applicationType": "直接适用：署名、修改、复制与网络传播权",
+        "judgeApplication": "法院把权利人主张的署名权、修改权、保护作品完整权、复制权和信息网络传播权分别对应到页脚标识、页面修改、软件安装与网站运营行为。宣传中的“开源免费”并不取代安装时许可协议，权利内容仍由软件著作权及具体授权文本决定。",
+        "judgeInterpretation": "权利人可以使用“开源免费”进行宣传，但只要实际许可文本设有保留标识和链接的条件，使用者应审查其是否接受该条件。终端用户是否实施受控行为、是否明知侵权，仍需结合建站主体、网站披露和证据来源判断。",
+        "locator": "最高人民法院（2022）最高法知民终290号“本院认为”关于涉案软件权项、终端用户行为与批量维权责任的论述。",
+        "analysis": {
+          "doctrine": "软件作品的权利束可以被拆分为多项行为。开源宣传、最终用户许可协议和实际使用方式可能互相冲突，司法判断应优先识别双方形成的具体许可文本及使用者行为。",
+          "framework": "先解释安装时许可协议，再确定被告删除标识或修改页面究竟落入署名、修改、复制或网络传播中的哪一项，随后审查直接实施者与建站服务者的分工。",
+          "caseMapping": "软件页面页脚标识和链接是许可文本明确要求的保留内容；被告作为终端用户使用软件，但网站可能由第三方建站主体搭建。法院因此区分终端使用和源头复制、闭源分发。",
+          "evaluation": "将权利束与主体分层，可以避免把所有网站主体一律视为侵权源头，也防止“开源免费”宣传掩盖随附许可条件。",
+          "boundary": "若许可协议未在安装或使用前合理提示、条款含义不清，或终端用户仅被动接收不含标识的成品网站，其是否实施受控行为及能否承担责任需另行证明。"
+        }
+      },
+      {
+        "lawId": "LAW-CN-SOFTWARE-024",
+        "applicationType": "责任规范：终端使用、源头复制与合理赔偿",
+        "judgeApplication": "法院在确认被诉软件受保护后，没有机械按起诉主体数量累计赔偿，而是区分复制并闭源分发的建站源头与不知情终端用户。被告披露建站主体、使用电子数据取证且权利人未先追溯源头，成为限制赔偿的重要事实。",
+        "judgeInterpretation": "民事责任的轻重应与行为类型、主观状态和损害因果相匹配。批量维权本身不违法，但权利人整体维权方式可影响合理开支和赔偿数额，避免对同一损害重复获取赔偿。",
+        "locator": "最高人民法院（2022）最高法知民终290号“本院认为”关于区分侵权源头、终端用户主观状态和 8000 余件批量诉讼的论述。",
+        "analysis": {
+          "doctrine": "软件侵权救济应回到行为与损害的比例关系。停止侵害针对持续危险，赔偿针对实际损失、违法所得或法院酌定，合理开支也须与必要维权活动相连。",
+          "framework": "先定位侵权源头和直接实施者，再评价终端用户的注意义务与披露行为，最后结合取证成本、源头可追溯性和批量诉讼规模确定赔偿。",
+          "caseMapping": "某餐饮公司是终端网站主体，已披露建站主体；没有证据证明其知道软件为侵权复制品。权利人未先追溯建站源头，却在全国提起大量同类诉讼，法院据此仅支持象征性赔偿。",
+          "evaluation": "裁判把“是否侵权”和“赔多少”分开，避免用大规模终端起诉替代对复制源头的追责，也提高开源/软件许可纠纷中责任配置的可预期性。",
+          "boundary": "若终端用户自行修改代码、去除标识并持续商业传播，或权利人有证据证明终端与源头共同实施侵权，其责任可能高于单纯被动使用；批量诉讼事实也不能抹去已证明的实际损害。"
+        }
+      }
+    ],
+    "OS-UK-01": [
+      {
+        "lawId": "LAW-UK-CDPA-016",
+        "applicationType": "权利边界：复制、发行和向公众传播",
+        "judgeApplication": "法院把 Getty 的版权请求拆成训练、模型保存、模型提供和具体输出环节，逐一寻找 CDPA 第16条所列的受控行为。仅在先接触作品、生成相似内容或模型可能受训练数据影响，并不等于被告实施了复制、发行或向公众传播作品的行为。",
+        "judgeInterpretation": "“向公众传播”或“发行复制件”需要可识别的作品载体或传播对象。通用生成模型能够输出某类图像，并不当然证明每次模型提供都在传播训练集中的具体作品；责任必须落在具体行为与具体作品之间。",
+        "locator": "Getty Images v Stability AI [2025] EWHC 2863 (Ch)，判决书版权部分关于受控行为、模型与侵权复制件关系的论证。",
+        "analysis": {
+          "doctrine": "著作权侵权是对具体排他权的侵害，不是对技术整体的抽象否定。模型训练、权重文件、推理服务和输出图像在事实层面必须分开，分别寻找复制件、控制主体和行为。",
+          "framework": "先固定具体作品，再证明被告制作或持有其复制件、向公众发行或传播该复制件，最后审查许可与例外。技术相似性只能作为证据线索，不能替代受控行为。",
+          "caseMapping": "Getty 主张 Stable Diffusion 使用训练图片，但法院认为模型权重未保存或复制可识别的版权作品。早期输出的水印图像可以支持有限的商标结论，却不能把整个模型定性为作品复制件。",
+          "evaluation": "该判决把版权责任重新锚定到具体复制件，避免仅凭训练规模和生成相似性扩张责任；同时也留下一个事实问题：若模型能够逐样本重构作品，结论可能改变。",
+          "boundary": "模型内部若实际存储可逆压缩副本，或服务在特定提示下输出与原作实质相同的表达，可能落入复制或传播；本案的模型不存储具体作品结论不能外推到所有生成式系统。"
+        }
+      },
+      {
+        "lawId": "LAW-UK-CDPA-017",
+        "applicationType": "核心解释：电子存储与临时复制",
+        "judgeApplication": "法院以第17条的“任何物质形式再现”和“电子方式存储”审查模型是否为复制件。Getty 需要证明模型权重中保存了作品的可识别表达，而不仅是统计关联、风格特征或生成可能性。",
+        "judgeInterpretation": "电子存储只有在其内容构成作品整体或实质部分的再现时才构成复制。模型参数可能来源于训练数据，但“来源于”不等于“存储了该作品”；法院要求把技术来源与版权复制件区分。",
+        "locator": "Getty Images v Stability AI [2025] EWHC 2863 (Ch)，判决书关于模型及压缩权重的证据评价和 CDPA 第17条适用的部分。",
+        "analysis": {
+          "doctrine": "复制权的对象是受保护表达。数字环境中的存储、缓存和临时复制都可能构成复制，但必须先证明存储内容与作品表达之间具有可识别对应。",
+          "framework": "识别作品、检查模型数据结构和权重、判断能否提取或重构作品、区分统计关联与表达再现、再评价是否属于实质部分。",
+          "caseMapping": "专家证据显示 Stable Diffusion 不保存训练图像的逐样本副本； Getty 也未证明常规运行会在模型中固定一份可识别复制件。法院因此否定版权侵权的基础。",
+          "evaluation": "该解释对生成式模型采取证据导向标准，避免把训练政策争议直接转换为复制权侵权；但它也要求原告具备模型取证能力，诉讼成本较高。",
+          "boundary": "如果模型对训练图像进行低损失记忆、可通过提示稳定重构，或服务端保存训练样本索引与图像副本，就可能满足第17条；具体技术设计决定法律结论。"
+        }
+      }
+    ],
+    "OS-UK-02": [
+      {
+        "lawId": "LAW-UK-INDUCING-BREACH",
+        "applicationType": "核心责任规则：合同外第三人促成许可违约",
+        "judgeApplication": "法院先解释 IBM 与 Winsopia 的许可条款，确认观察、测试、研究和互操作行为没有获得无限豁免；再审查 LzLabs 与 Mr Moores 是否知道合同限制、是否促使 Winsopia 实施违约行为并从中获益。",
+        "judgeInterpretation": "原告无需与 LzLabs 存在直接合同，也可以依据诱导违约和非法手段共谋获得救济；但责任仍须锚定一份有效合同、一次具体违约、第三人的知情与促成意图。仅仅开发兼容产品，或代码最终不相似，并不当然足够。",
+        "locator": "IBM v LzLabs [2025] EWHC 532 (TCC)，判决书关于 IBM 许可协议违约、诱导违约及非法手段共谋责任的论证。",
+        "analysis": {
+          "doctrine": "合同只约束当事人，普通法侵权规则则在特定条件下约束故意破坏合同权利的第三人。其目的是防止第三人借助他人违约取得本应通过谈判获得的技术或市场利益。",
+          "framework": "逐项证明合同、受约束主体、具体条款、违约行为、第三人的合同知情、诱导或促成意图、因果关系与损害，再区分直接诱因责任和共谋责任。",
+          "caseMapping": "Winsopia 是 IBM 许可的受约束方，其观察、测试和兼容开发越过具体许可限制；LzLabs 与 Mr Moores 知道这些限制并安排相关行为，使违约服务于兼容系统开发。",
+          "evaluation": "该案说明互操作目标不会自动消除闭源许可限制。开源法学应把“技术上可研究”与“合同上可实施”分开，并以实际授权链条确定责任。",
+          "boundary": "若行为属于强制性法定例外、许可明确允许的接口测试，或第三人不知道且没有合理理由知道合同限制，诱导违约要件可能不成立；共谋责任还需独立证明非法手段和共同目的。"
+        }
+      }
+    ],
+    "OS-UK-04": [
+      {
+        "lawId": "LAW-UK-FIDUCIARY",
+        "applicationType": "义务来源：技术能力不产生信义关系",
+        "judgeApplication": "法院先问开发者是否对 Tulip 承担为他方利益处理事务的信义义务，而不是直接从代码可以修改这一技术事实推导救助责任。开发者维护开放协议和客户端，不持有私钥，也不控制矿工、节点或用户资产，未形成原告主张的托付关系。",
+        "judgeInterpretation": "衡平法义务需要既有法律关系、承诺、信赖或职责作为基础。能够修改代码只说明存在技术影响力和机会，并不等于对第三方数字资产享有控制权或承诺保护。",
+        "locator": "Tulip Trading Ltd v Bitcoin Association for BSV [2022] EWHC 667 (Ch)，判决书关于衡平法义务、开发者控制关系及域外送达的论证。",
+        "analysis": {
+          "doctrine": "信义义务的核心是忠诚和禁止利益冲突，其前提是为他人或代表他人处理事务。开源维护者、贡献者、基金会、矿工、节点和用户是不同角色，不能因共同参与同一网络而合并成一个受托主体。",
+          "framework": "先画主体与资产控制图，再识别明示承诺或既有关系，然后判断原告是否把事务托付给开发者、是否形成合理信赖，最后才讨论注意或救助义务。",
+          "caseMapping": "Tulip 的私钥被盗，资产转移由网络规则和节点行为决定；开发者能提出代码变更，但无权单方转移资产或控制整个网络。法院据此认为不存在原告主张的衡平法义务。",
+          "evaluation": "该判决为开源维护者划出责任边界：开放代码可被修改不等于维护者对每个下游使用者的财产安全承担无限担保。责任应回到控制、承诺和可预见信赖。",
+          "boundary": "若项目运营者实际托管私钥、作出资产救援承诺，或对特定用户形成持续控制与依赖，信义义务或类似责任仍可能成立；本案不能覆盖托管钱包和中心化平台。"
+        }
+      }
+    ],
+    "OS-UK-05": [
+      {
+        "lawId": "LAW-UK-CDPA-016",
+        "applicationType": "直接适用：代码表达、实质部分与独立创作",
+        "judgeApplication": "法院要求原告证明被告实施了受第16条控制的复制行为，而非仅证明产品功能或结构相似。比对对象是源代码中受保护的表达及其实质部分；开源材料、通用实现和独立创作证据则用于解释相似来源。",
+        "judgeInterpretation": "软件功能、接口需求和一般结构不能把互不相同的代码自动连接成复制关系。即使最终功能相似，只要关键代码表达没有达到实质复制程度，且被告能够展示独立编写过程，著作权侵权请求就不能成立。",
+        "locator": "Jumar Solutions Ltd v McKee [2016] EWHC 1361 (Ch)，判决书关于源代码相似性、实质部分和独立创作抗辩的部分。",
+        "analysis": {
+          "doctrine": "软件著作权保护具体表达而非抽象功能。实质相似判断应排除通用代码、开源材料、必要接口和由功能决定的表达，再观察受保护部分是否被复制。",
+          "framework": "固定权属与版本、清理公有领域和开源代码、比较源代码结构与表达、审查独立开发证据、最后判断复制范围与损害。",
+          "caseMapping": "Jumar 以功能相近和开发合作关系证明复制，但法院认为相似部分可由通用需求、公开材料和独立实现解释，未达到实质复制。对应的保密材料使用则进入另一责任路径。",
+          "evaluation": "该案把功能相似与代码复制拆开，对开源兼容实现尤其重要：开发者可以参考功能和公开规范，但最终责任仍取决于是否复制受保护表达。",
+          "boundary": "若被告复制了核心源代码、隐藏注释中的特殊结构或明知使用原告代码而未披露来源，独立创作抗辩可能失败；开源来源也必须与实际代码版本对应，不能只作概括说明。"
+        }
+      },
+      {
+        "lawId": "LAW-UK-CONFIDENCE",
+        "applicationType": "并行责任：保密信息与著作权分别判断",
+        "judgeApplication": "法院没有把保密信息请求并入著作权侵权，而是分别审查信息是否秘密、是否在保密情势下披露、McKee 是否未经授权使用以及是否造成不利。McKee 在部分开发中使用演示模型和测试标准，足以触发保密责任。",
+        "judgeInterpretation": "使用保密材料形成开发思路与在最终软件中复制或披露该材料是两个层次。前者可能违反保密义务，后者还可能涉及著作权；没有证据证明软件使用或分发披露秘密内容，并不妨碍保密请求部分成立。",
+        "locator": "Jumar Solutions Ltd v McKee [2016] EWHC 1361 (Ch)，判决书关于保密信息、演示模型、测试标准及披露范围的部分。",
+        "analysis": {
+          "doctrine": "保密责任保护信息的秘密状态和关系中的信赖，不要求信息构成作品。它与著作权可以并行，也可以在不同事实基础上只成立其中之一。",
+          "framework": "先识别具体信息，再判断秘密性、披露情势、义务范围、未经授权使用、因果与损害，最后检查公开来源或合法独立开发抗辩。",
+          "caseMapping": "Jumar 的演示模型和测试标准并非公开材料，McKee 在合作关系中取得并在部分开发中直接使用，构成未经授权使用；但最终软件没有证据表明复制或披露这些具体秘密。",
+          "evaluation": "该案展示了软件证据图的双轨结构：代码相似性服务著作权，信息流与使用痕迹服务保密责任；一条路径失败不妨碍另一条路径成立。",
+          "boundary": "若信息已公开、接收者未处于保密情势，或使用仅停留在一般技能和抽象想法，保密责任可能不成立。保密义务也不能被用来永久垄断行业知识。"
+        }
+      }
+    ],
+    "OS-EU-01": [
+      {
+        "lawId": "LAW-EU-SOFTWARE-1-2",
+        "applicationType": "核心边界：表达受保护，功能与接口思想不受保护",
+        "judgeApplication": "欧盟法院以该条区分 SAS 系统的具体表达与实现其功能的编程语言、文件格式和接口规则。World Programming 学习 SAS 功能并开发可读取其数据的竞争软件，并不因目标功能相同就侵害计算机程序著作权。",
+        "judgeInterpretation": "程序的功能、语言和格式本身属于思想、原则或功能要素，不能由单一供应商通过版权垄断。只有具体的源代码、对象代码或其他原创表达才受保护；兼容实现仍不得复制受保护表达。",
+        "locator": "SAS Institute v World Programming, Case C-406/10，判决书关于计算机程序保护对象、编程语言和文件格式的第 30 段以下相关论证。",
+        "analysis": {
+          "doctrine": "软件版权保护表达而不保护功能，是互操作和后续创新的制度基础。接口可能具有技术约束，但其背后的思想与原则不得被版权排他权封闭。",
+          "framework": "先拆分功能、语言、格式、接口规范和实际代码，再判断被告复制的是思想/功能还是具体表达，最后审查许可和合同责任。",
+          "caseMapping": "SAS 拥有分析和数据处理软件；World Programming 参考 SAS 语言与输出，开发能够运行相似程序的替代实现。法院认为其学习的是不受保护的功能要素，而非复制 SAS 源代码。",
+          "evaluation": "该解释允许兼容产品在同一功能层面竞争，同时保留 SAS 对具体代码和合同安排的救济。开源兼容项目因此应保存独立编写证据，避免把接口规范直接翻译为复制代码。",
+          "boundary": "若兼容产品复制了源代码、内部数据结构的具体表达或超出功能必要范围的组织方式，仍可能侵权；接口可替代性越弱，越需要审查是否形成表达复制。"
+        }
+      },
+      {
+        "lawId": "LAW-EU-SOFTWARE-5-3",
+        "applicationType": "使用权限：观察、研究与测试功能",
+        "judgeApplication": "法院确认合法使用者有权在加载、运行和存储等获许行为中观察、研究和测试程序功能，以确定其背后的思想与原则。World Programming 的行为落在这项研究权限内，不等于获得复制源代码或绕过许可限制的授权。",
+        "judgeInterpretation": "第5(3)条保护的是学习和理解功能的过程，不保护复制表达的结果。权利人可以限制使用者实施未经许可的加载、运行或其他行为，也可以就合同限制主张责任，但不能用著作权禁止对功能的研究。",
+        "locator": "SAS Institute v World Programming, Case C-406/10，判决书关于合法使用者观察、研究或测试权及合同限制的第 40 段以下相关论证。",
+        "analysis": {
+          "doctrine": "研究权服务于思想与表达二分法，使合法使用者能够理解程序功能，避免版权把技术知识封闭。它只削弱特定观察行为的侵权基础，不改变合同义务。",
+          "framework": "先确认使用者是否合法持有或获许可使用副本，再审查观察、测试是否发生在获许的加载和运行过程中，最后判断是否复制了超出功能理解范围的表达。",
+          "caseMapping": "World Programming 是被许可的 SAS 学习版使用者，其运行和分析行为用于确定程序功能。法院据此允许其研究功能，同时指出违反许可条款仍可诱发合同责任。",
+          "evaluation": "该案把版权例外与合同法责任分轨：不侵权不等于不违约。开源兼容项目即使依赖研究权，也必须说明副本来源、使用范围和许可条款。",
+          "boundary": "研究权不覆盖盗版副本、超出获许加载运行的复制，也不授权直接复制源代码。合同能否排除该法定权能，还须结合欧盟法强制性和成员国合同法判断。"
+        }
+      }
+    ],
+    "OS-US-01": [
+      {
+        "lawId": "LAW-US-COPYRIGHT-107",
+        "applicationType": "直接适用：接口重实现的四因素合理使用",
+        "judgeApplication": "最高法院在假定 Java API 声明可受版权保护的前提下，按第107条审查 Google 的使用。法院强调目的和性质具有高度转化性、复制限于实现互操作所需的声明代码、被复制部分与整体市场影响之间的关系，并避免机械适用四因素。",
+        "judgeInterpretation": "合理使用不是简单的商业/非商业二分。为让开发者使用既有技能、缩短开发周期并形成新平台，对接口声明的有限复制可以具有转化目的；同时，法院把 Sun/Java 的市场与 Android 的独立智能手机市场区分。",
+        "locator": "Google LLC v Oracle America, Inc., 593 U.S. 1 (2021)，最高法院判决书关于四因素合理使用及 Java API 声明复制的主要论证。",
+        "analysis": {
+          "doctrine": "合理使用通过目的性质、作品性质、使用数量和实质比例、市场影响综合平衡。它保护后续创新和互操作空间，同时不允许以“兼容”名义任意复制核心表达。",
+          "framework": "先确定作品与复制范围，再审查使用是否具有新的技术目的和公共利益，随后检查复制是否超出实现兼容所需，最后评估对原作市场和许可市场的影响。",
+          "caseMapping": "Google 复制了 Java API 声明和组织结构，但为实现 Android 开发者熟悉的应用接口；被复制代码是大型 Java 平台的一小部分，且法院认为不能仅因手机市场巨大就把所有 Android 成功归功于声明复制。",
+          "evaluation": "该案支持在特定条件下为互操作而复制接口，但不是开放所有 API 的通行证。开发者仍应优先使用公开规范、经许可的声明和独立实现，并保存范围控制证据。",
+          "boundary": "若复制扩展到实现代码、内部结构和非兼容必要部分，或直接替代原平台的核心市场，合理使用抗辩可能失败。法院未最终判定 API 的可版权性，故不能把本案简化为“API 不受保护”。"
+        }
+      }
+    ],
+    "OS-US-02": [
+      {
+        "lawId": "LAW-US-COPYRIGHT-106",
+        "applicationType": "权利基础：开源许可证限定排他权范围",
+        "judgeApplication": "法院先确认 Jacobsen 对模型铁路解码软件享有第106条项下的复制、改编和发行权，再审查 Artistic License 是否将署名和来源条件纳入授权范围。被告被指复制并修改后未按许可证标注来源，因此问题不是单纯合同宣传，而是是否超出第106条的许可。",
+        "judgeInterpretation": "许可证如果把条件表述为使用、复制或分发的前提，条件即构成著作权授权范围的一部分。满足条件的使用属于获许行为；不满足条件的使用落入版权人保留的排他权。",
+        "locator": "Jacobsen v Katzer, 535 F.3d 1373 (Fed. Cir. 2008)，判决书关于 Artistic License 条件、版权授权与合同承诺区别的论证。",
+        "analysis": {
+          "doctrine": "开源许可证可以同时具有合同和著作权授权效果。关键不是标签是“license”还是“contract”，而是文本是否以版权人授予许可的方式设定行为边界。",
+          "framework": "先识别受控行为与权利，再解释许可条款，判断条件是独立合同承诺还是使用授权的前提，最后决定著作权侵权与违约请求的可用性。",
+          "caseMapping": "Artistic License 要求下游保留作者署名、文件来源并披露修改；被告分发衍生软件时未履行这些条件。联邦巡回法院据此认为版权侵权主张足以通过禁令审查门槛。",
+          "evaluation": "该案为开源许可证执行提供了版权法入口，也说明署名与来源信息不是礼仪要求，而是维持后续用户可追溯性和许可证链的技术法律条件。",
+          "boundary": "并非所有许可证条款都会限制授权范围。若条款只约定付款、支持或一般合作义务，可能更适合作为合同请求；具体文本、违约严重性和授权结构决定路径。"
+        }
+      },
+      {
+        "lawId": "LAW-US-COPYRIGHT-501",
+        "applicationType": "诉权规范：违反许可条件进入侵权救济",
+        "judgeApplication": "法院以第501条为版权侵权请求的程序和责任入口：若被告复制、改编或分发行为超出许可证授权，违反第106条排他权，原告即可作为版权人主张侵权，并申请初步禁令等救济。",
+        "judgeInterpretation": "开源许可证条件一旦被解释为授权范围，违反条件就不只是普通合同问题，而可能使行为人成为版权侵权者。该条的适用取决于对许可证文本的实质解释，不取决于当事人是否签过纸质合同。",
+        "locator": "Jacobsen v Katzer, 535 F.3d 1373 (Fed. Cir. 2008)，判决书关于版权侵权诉由和初步禁令要件的部分。",
+        "analysis": {
+          "doctrine": "版权侵权诉权把排他权与程序救济连接起来。许可范围越清楚，越能把开源条件纳入第501条的侵权判断，从而提供停止侵害、禁令和法定赔偿等版权救济。",
+          "framework": "证明原告享有受保护作品、被告实施第106条行为、许可未覆盖该行为、条件违反与行为之间的关联，再审查禁令或其他救济要件。",
+          "caseMapping": "原告是模型铁路软件作者；被告复制并修改了程序，且在分发衍生软件时未保留 Artistic License 要求的来源信息。法院认定侵权主张具有可审理基础。",
+          "evaluation": "将开源合规与版权诉权连接，能强化许可证的实际执行力；同时也要求原告精确说明哪一条款限制哪一项行为，避免把所有不合规都笼统称为侵权。",
+          "boundary": "若许可条款被认定为独立承诺，或被告行为未落入复制、改编、发行等排他权，第501条可能不适用；合同违约请求与版权侵权请求仍应分别分析。"
+        }
+      }
+    ],
+    "OS-US-03": [
+      {
+        "lawId": "LAW-OPEN-GPLV3",
+        "applicationType": "许可条件：商业集成的再分发义务",
+        "judgeApplication": "法院在简易判决阶段审查 Ghostscript、GPLv3 与 Hancom 办公软件集成的具体事实，特别是 Hancom 是否分发衍生作品、是否履行源代码开放义务，以及案件是否还存在合同与版权交叉问题。该阶段结论不能代替终局裁判。",
+        "judgeInterpretation": "GPLv3 第5条要求以源码形式传播基于受保护程序形成的作品，并在整体分发时按同一许可证向接收者授权。法院需以技术事实确认被诉代码是否属于该条所称的基于程序的作品，不能用“使用了 GPL 软件”一句话替代。",
+        "locator": "Artifex Software, Inc. v Hancom, Inc., No. 3:16-cv-06982 (N.D. Cal.), 2017年9月12日命令关于 GPL 条件、商业集成与简易判决范围的论证。",
+        "analysis": {
+          "doctrine": "GPLv3 通过著作权许可实现源代码共享。再分发者可以在商业产品中使用 GPL 程序，但必须满足相应源码、通知和同许可证授权条件；条件是否触发取决于作品关系与分发事实。",
+          "framework": "先确认受 GPL 保护的代码及版本，再分析被诉软件是否包含或衍生自该代码，随后检查分发方式、源码提供、许可声明和接收者权利，最后评价侵权与合同竞合。",
+          "caseMapping": "Artifex 将 Ghostscript 以 GPLv3 发布，同时提供商业许可；Hancom 被指将相关技术用于办公软件而未履行开源或商业授权条件。案件阶段仍在处理哪些主张可进入简易判决。",
+          "evaluation": "该案提醒案例库把阶段性裁定与终局判决分开。它适合展示 GPL 商业集成的问题结构，但不能据此宣称所有 GPLv3 条件已获得终局司法确认。",
+          "boundary": "独立程序、可分离组件、内部使用、未发生分发和有效商业许可都可能改变结论。缺乏完整命令和设备事实时，任何超出阶段性证据的结论都应保留。"
+        }
+      },
+      {
+        "lawId": "LAW-US-COPYRIGHT-501",
+        "applicationType": "竞合责任：版权侵权诉由与合同请求并行",
+        "judgeApplication": "第501条为 Artifex 的版权侵权主张提供诉由基础，但法院没有在每个简易判决请求中都接受“违反 GPL 自动等于版权侵权”的简化论证。法院需要分别判断具体分发是否违反受控权、许可证条件是否限制授权范围，以及合同请求是否独立。",
+        "judgeInterpretation": "开源许可证争议可以同时产生合同与版权两种路径。第501条只处理排他权违反；若事实仅证明承诺未履行、但使用仍在授权范围内，则合同路径更合适。",
+        "locator": "Artifex Software, Inc. v Hancom, Inc., No. 3:16-cv-06982 (N.D. Cal.), 2017年9月12日命令关于版权侵权、GPL 违约与请求范围的程序处理。",
+        "analysis": {
+          "doctrine": "版权与合同竞合使开源许可执行更复杂。法院要避免把一切许可义务都版权化，也要避免把授权条件降格为无法阻止继续使用的合同承诺。",
+          "framework": "分别建立版权侵权要件与合同要件，比较两者的行为、损害和救济；在许可证文本上识别“授权前提”与“独立承诺”，并检查是否存在重复救济。",
+          "caseMapping": "Artifex 同时提出 GPL 和版权相关请求，Hancom 则争辩商业使用和开源义务。法院在简易判决阶段只处理部分请求，要求回到具体事实与可审判争点。",
+          "evaluation": "该案的价值在于程序边界：阶段性命令不能被用来制造终局规则。对课程而言，它训练区分“法院讨论了 GPL”与“法院已经判定 GPL 全面可执行”。",
+          "boundary": "后续完整裁判、合同准据法、软件版本及实际分发证据都可能改变结论。当前资料只能支持有限命题，不能扩展为对所有商业集成的统一责任判断。"
+        }
+      }
+    ],
+    "OS-US-04": [
+      {
+        "lawId": "LAW-US-COPYRIGHT-102B",
+        "applicationType": "核心边界：菜单层级属于操作方法",
+        "judgeApplication": "第一巡回法院全席审理时，把 Lotus 1-2-3 的菜单命令层级放在第102(b)条下判断：用户已经学习的命令名称、排列和操作路径服务于执行电子表格功能，属于不受版权保护的方法、程序或系统，而不是可由版权垄断的具体表达。",
+        "judgeInterpretation": "即使菜单设计需要投入劳动，也不能仅因创作成本高就获得版权。判断重点是结构是否表达信息，还是提供一套操作程序；Borland 为兼容用户技能而复制命令层级，落入后者。",
+        "locator": "Lotus Development Corp. v Borland International, Inc., 49 F.3d 807 (1st Cir. 1995) (en banc)，全席判决关于菜单层级、第102(b)条和操作方法的论证。",
+        "analysis": {
+          "doctrine": "思想表达二分法排除方法、系统和操作程序，保证后续开发者可以围绕功能进行兼容竞争。版权保护具体表达，但不应赋予对用户操作路径的永久控制。",
+          "framework": "先识别被复制要素，再问它是否传达可保护表达，还是主要规定执行任务的方法；随后审查替代表达与兼容目的，最后评价是否仍有具体表达复制。",
+          "caseMapping": "Lotus 的菜单层级具有具体名称和结构，但其功能是让用户选择命令并执行电子表格操作；Borland 复制该层级，是为了让熟悉 Lotus 的用户直接在 Quattro Pro 中工作。",
+          "evaluation": "该案为 API、快捷键和命令体系等互操作要素提供了思想/方法边界。它不意味着界面可任意复制，图形、文案和其他原创表达仍可能分别受保护。",
+          "boundary": "菜单中的独特图形、说明文字、视觉布局或非功能表达可能受版权保护。第102(b)条只排除方法本身，不会把整个软件界面一并放入公共领域。"
+        }
+      }
+    ],
+    "OS-US-06": [
+      {
+        "lawId": "LAW-US-COPYRIGHT-107",
+        "applicationType": "核心抗辩：互操作反汇编与中点复制",
+        "judgeApplication": "第九巡回法院按第107条四因素审查 Accolade 为开发兼容游戏而反汇编 Sega 主机代码的行为。法院区分中间复制与最终产品：为理解兼容要求而复制对象代码可以具有转化目的，但最终游戏不能复制超出兼容所需的受保护表达。",
+        "judgeInterpretation": "反汇编本身不是自动侵权，也不是自动豁免。合理使用取决于复制目的、是否必需、复制数量与市场影响；在兼容开发中，若没有其他可行方式理解接口，中点复制更可能具有正当性。",
+        "locator": "Sega Enterprises Ltd. v Accolade, Inc., 977 F.2d 1510 (9th Cir. 1992)，判决书关于反汇编、中间复制和四因素合理使用的论证。",
+        "analysis": {
+          "doctrine": "合理使用为后续创新保留空间，尤其适用于为实现互操作而研究既有软件。关键是把必要研究复制和最终商业替代品中的表达复制分开。",
+          "framework": "审查使用目的、原作性质、复制数量与实质比例、市场影响；再判断是否存在更少复制的替代方式，以及最终产品是否保留了受保护表达。",
+          "caseMapping": "Accolade 复制 Sega 主机代码主要是为识别游戏运行所需接口，开发出的游戏与主机系统竞争但并不替代主机代码。法院因此支持中间复制属于合理使用。",
+          "evaluation": "该案为模拟器、兼容层和开源逆向工程提供重要边界，但也要求开发者保存研究记录，证明复制范围限于理解接口，最终产品未搬运原代码。",
+          "boundary": "若所谓兼容只是复制原作核心内容，或最终产品包含大量受保护源代码、图形和音频，合理使用抗辩会缩小。商业目的不是决定性否定，但会影响市场影响评价。"
+        }
+      }
+    ],
+    "OS-US-07": [
+      {
+        "lawId": "LAW-US-COPYRIGHT-106",
+        "applicationType": "权利基础：模拟器开发中的复制行为",
+        "judgeApplication": "法院先承认 Connectix 在开发 Virtual Game Station 过程中复制了 Sony 主机固件和系统代码，相关行为从形式上落入第106条复制权。争点因此不是“没有复制”，而是这些复制是否因转换性目的和开发阶段而受合理使用保护。",
+        "judgeInterpretation": "技术上的中间复制不能因为最终产品创新就自动免责。原告必须建立复制权基础；被告再依据第107条证明研究、测试和开发阶段复制的目的、数量和市场影响满足合理使用。",
+        "locator": "Sony Computer Entertainment, Inc. v Connectix Corp., 203 F.3d 596 (9th Cir. 2000)，判决书关于复制权、固件复制与合理使用关系的论证。",
+        "analysis": {
+          "doctrine": "复制权覆盖临时和中间复制，但在软件兼容开发中，版权法通过合理使用调节研究复制与创新之间的关系。权利成立与抗辩成立必须分开论证。",
+          "framework": "先证明复制对象与行为，再评价使用目的、作品性质、复制比例、市场影响以及是否存在更少复制的替代方案。",
+          "caseMapping": "Connectix 复制 Sony 固件，用于在 Mac 上模拟 PlayStation 游戏运行环境；法院认为该中间复制服务于新平台和非索尼硬件上的转换性使用，且 Connectix 最终产品没有复制游戏内容。",
+          "evaluation": "该案支持兼容平台开发，但并未允许销售固件或游戏副本。开发者应把中间研究副本、最终分发内容和用户使用环节分开管理，避免合理使用范围外溢。",
+          "boundary": "若模拟器分发原固件、绕过技术保护措施或直接复制游戏内容，合理使用可能不成立。市场影响还应考虑模拟器是否成为原作平台的直接替代。"
+        }
+      },
+      {
+        "lawId": "LAW-US-COPYRIGHT-107",
+        "applicationType": "核心抗辩：转换目的与市场影响",
+        "judgeApplication": "第九巡回法院采用四因素分析，认为 Connectix 对固件的中间复制具有转换性：目的是开发能在不同硬件上运行的游戏环境，而非复制或替代 Sony 的操作系统。复制数量虽大，但主要限于开发测试所需，且没有证据显示其损害了独立固件许可市场。",
+        "judgeInterpretation": "转换性使用不是要求改变原作表达，而是要求产生新的技术功能或市场价值。法院同时审查最终产品是否直接替代原作、是否使原作市场被稀释，并拒绝仅凭商业性质否定合理使用。",
+        "locator": "Sony Computer Entertainment, Inc. v Connectix Corp., 203 F.3d 596 (9th Cir. 2000)，判决书关于合理使用四因素的详细论证。",
+        "analysis": {
+          "doctrine": "合理使用以比例判断保护创新与激励。软件研究中，为理解兼容条件而进行的中间复制可能比最终产品中的表达复制更接近合法的转化性研究。",
+          "framework": "先识别使用目的和新功能，再评价原作性质、复制数量与必要性、对原作和许可市场的现实影响，并检查是否存在可替代的低复制技术路径。",
+          "caseMapping": "Connectix 复制固件用于模拟器和兼容性测试，法院认为最终产品在 Mac 上创造新的游戏运行市场，并没有直接销售 Sony 固件或操作系统。",
+          "evaluation": "该案把技术兼容研究纳入合理使用，同时保留市场损害核心。对开源模拟项目而言，最危险的不是临时分析复制，而是把固件、游戏和密钥一并分发。",
+          "boundary": "若复制持续到最终产品、降低原作平台销量，或通过绕过技术措施获得核心内容，四因素平衡可能转向权利人。合理使用不是对所有逆向工程的概括许可。"
+        }
+      }
+    ],
+    "OS-US-13": [
+      {
+        "lawId": "LAW-US-DMCA-1202B",
+        "applicationType": "构成要件：版权管理信息与既有复制件",
+        "judgeApplication": "第九巡回法院把第1202(b)条适用于 GitHub Copilot 的主张拆成具体行为：训练时是否取得受保护代码复制件、是否故意删除或改变附于复制件的版权管理信息，以及分发对象是否为该复制件或已知被改变的元数据。法院认为原告所指主要是模型生成相似新代码，尚不能证明被告从训练代码复制件中移除信息后再分发。",
+        "judgeInterpretation": "第1202(b)条不是一般性的来源说明义务。开源许可证要求作者、来源和修改状态等信息，但私法救济必须与条文所控制的删除、改变或传播行为对应；概率生成模型输出相似但非复制的内容，不会自动触发该条。",
+        "locator": "Doe v. GitHub, Inc., 191 F.4th 1061 (9th Cir. 2026)，判决书关于第1202(b)条、Copilot 生成过程及版权管理信息的论证。",
+        "analysis": {
+          "doctrine": "版权管理信息规则保护附着于作品副本的来源、作者、许可和使用条件信息，防止这些信息被删除后便利侵权。其责任仍以受保护复制件和法定行为为锚点。",
+          "framework": "先固定训练代码与许可证元数据，再证明具体副本、删除或改变行为、行为人知情，以及后续分发是否针对该副本或已知被改变的信息，最后审查侵权诱导、便利或掩盖的意图要件。",
+          "caseMapping": "GitHub 托管公开代码并提供项目元数据；Copilot 从大量代码中学习概率关系并生成新代码。法院未把模型参数或新生成的相似代码等同于被删去元数据的原复制件。",
+          "evaluation": "该路径防止把“开源许可证未随 AI 输出显示”直接升格为 DMCA 责任，同时保留合同、许可证和常规版权路径；技术取证必须证明模型保存或传播了具体作品复制件。",
+          "boundary": "若训练服务保存并转发去除许可证信息的代码仓库快照，或模型能够输出原作品的逐字复制件且行为人符合知情要件，结论可能不同。本案尚未处理全部合同请求。"
+        }
+      }
+    ],
+    "OS-US-14": [
+      {
+        "lawId": "LAW-US-IEEPA-1702",
+        "applicationType": "授权边界：可封锁财产与无人控制合约",
+        "judgeApplication": "第五巡回法院依据第1702(a)(1)(B)条审查财政部能否对 Tornado Cash 智能合约行使封锁权。法院把条文动词所要求的行为对象落到“property”，并要求该财产存在可归属、可持有或可控制的外国或外国国民利益。",
+        "judgeInterpretation": "开放式软件代码可被任何人复制和部署，并不产生一个可由行政部门统一持有或处分的财产。不可变合约实例没有所有者、运营者或修改权人时，不能仅因协议提供交易功能就把它视为可全面封锁的财产。",
+        "locator": "Van Loon v. Department of the Treasury, 122 F.4th 549 (5th Cir. 2024)，判决书关于 IEEPA 财产概念、智能合约控制关系及制裁范围的论证。",
+        "analysis": {
+          "doctrine": "行政制裁必须有明确法律授权和可识别的行为或财产对象。技术基础设施的开放性与去中心化会改变传统以账户、主体或资产为中心的执行方式。",
+          "framework": "先识别制裁对象是主体、服务、地址还是具体资产，再证明该对象属于法条所称财产及美国管辖，随后审查控制关系、程序保障和宪法边界。",
+          "caseMapping": "涉案核心 Tornado Cash 合约公开、不可变且无人控制；代码作者、部署者、节点和用户不是同一主体。财政部把合约地址作为封锁对象，未能满足 IEEPA 财产利益的可归属要求。",
+          "evaluation": "该解释限制行政机关把不可控制的开源代码当作可统一冻结的财产，但不排除针对特定运营者、资产、交易或违反制裁的行为采取其他措施。",
+          "boundary": "若某实体能够升级、暂停、收取费用或控制合约密钥，该实例可能形成可制裁利益；针对外国国民的交易或资产仍可能有独立执法基础。"
+        }
+      }
+    ],
+    "OS-US-15": [
+      {
+        "lawId": "LAW-US-FRCIVP-26C",
+        "applicationType": "比例原则：敏感数据开示与中止申请",
+        "judgeApplication": "法院在审查全面中止证据开示的申请时，须权衡私钥、钱包和设备数据的敏感性、对属人管辖抗辩的必要性以及开示负担。现有命令表明，法院允许与管辖有关的部分继续，并驳回超出该必要范围的中止请求。双方后联合撤诉；法院不带偏见结案，没有实体裁判。",
+        "judgeInterpretation": "保护令可以限制披露方式、范围和接收者，但不是只要出现私钥或加密资产数据就当然停止全部开示。提出属人管辖抗辩的一方仍可能须提交足以审查其与法域联系的材料。",
+        "locator": "JustM2J, LLC v. Brewer, No. 2:25-cv-00380-DAD-SCR (E.D. Cal. Aug. 18, 2025)，法院关于证据开示中止及属人管辖相关材料的命令。",
+        "analysis": {
+          "doctrine": "证据开示以相关性、比例性和保密保护为边界。涉及数字资产私钥时，保护重点包括访问权限、脱敏、最小必要范围和不扩大第三人风险。",
+          "framework": "先明确待证事实与管辖抗辩，再区分私钥本体、钱包地址、交易记录、设备日志和通信，随后选择分层提交、保护令或专家检验，最后定期复核范围。",
+          "caseMapping": "案件涉及伪造开源软件包、私钥控制和链上资产；法院没有实体认定这些指控，只处理审查属人管辖所需的有限开示。",
+        "evaluation": "该程序路径把隐私保护与诉讼证明需求结合，避免全面停摆，也防止把高度敏感材料无限扩展到全部实体争点。最终撤诉不评价该命令的实体对错。",
+          "boundary": "若材料与属人管辖或责任事实均不相关，或披露将造成难以弥补的风险，法院可进一步限缩或禁止；保护令不能替代对私钥的严格访问控制。"
+        }
+      }
+    ],
+    "OS-US-16": [
+      {
+        "lawId": "LAW-US-CA-PENAL-632",
+        "applicationType": "隐私责任：秘密通信与第三方传输",
+        "judgeApplication": "Frasco 案中，陪审团就相关通信请求认定：Meta 使用电子设备故意窃听或录制为“是”，原告具有合理保密期待为“是”，取得所有当事人同意为“否”。这些答案对应加州隐私侵入法争点；后续和解批准与救济仍待明确最终命令。争议事实聚焦 Flo 应用通过 SDK 向第三方传输用户输入的月经、排卵和避孕信息。",
+        "judgeInterpretation": "开源 SDK 可以被普遍复用，但应用运营者实际决定是否集成、如何配置事件以及传输哪些字段。责任判断取决于具体通信是否具有合理保密期待，以及第三方取得内容是否未经全体当事人同意。",
+        "locator": "Frasco v. Flo Health, Inc., No. 21-cv-00757-JD, ECF No. 756 (N.D. Cal. Aug. 4, 2025)，陪审团裁决表及相关案卷条目。",
+        "analysis": {
+          "doctrine": "秘密通信保护关注通信参与者的合理保密期待与同意。敏感健康信息的商业传输，尤其需要把隐私政策、界面提示、SDK 事件和实际接收方相互核对。",
+          "framework": "先确认通信内容与参与人，再审查应用告知和同意路径，随后还原 SDK 配置、发送字段、网络请求与第三方使用，最后评价法定责任和救济。",
+          "caseMapping": "Flo 应用让用户输入高度私密健康信息，并通过 Facebook SDK 向 Meta 和 Google 发送事件。开源代码层只说明工具来源，不能推翻应用运营者的配置与披露事实。",
+          "evaluation": "该案把开源技术背景与隐私责任正确分层：代码公开不免除部署者的告知义务，SDK 提供者、应用运营者和接收方仍须依各自行为分别评价。",
+          "boundary": "若用户已就具体传输作出有效同意，或传输内容已充分去标识且不保留秘密通信属性，请求基础会减弱；本命令也不代表所有被告和所有请求均已终局。"
+        }
+      }
+    ],
+    "OS-US-17": [
+      {
+        "lawId": "LAW-US-FRCIVP-12B6",
+        "applicationType": "程序门槛：诉状充分性与开源治理争议",
+        "judgeApplication": "法院按第12(b)(6)条判断 Asher 的诉状是否陈述了合同关系、权益承诺和不当得利要素。法院驳回全部驳回动议，说明原告关于开源隐私协议组织治理和12.3%权益的事实主张达到继续审理门槛。",
+        "judgeInterpretation": "驳回动议不是实体审判。法院只判断在合理接受诉状事实时，原告是否可能获得救济；该裁定不确认合同成立、贡献对价充分或具体股权比例最终属于原告。",
+        "locator": "Asher v. 0xbow, No. 3:25-cv-01057, 2026 WL 2268379 (M.D. Tenn. Aug. 6, 2026)，法院关于第12(b)(6)条驳回动议的命令。",
+        "analysis": {
+          "doctrine": "诉状门槛要求可理解的事实而非结论性标签。开源治理中的贡献、承诺和权益分配若缺乏正式协议，仍可从通信、行为与组织过程推断可执行关系。",
+          "framework": "先识别被诉请求及其必要要素，再检查诉状是否给出具体事实和合理推断，随后把程序认定与最终证据判断分开。",
+          "caseMapping": "被告主张缺少可执行股权安排；法院认为原告围绕贡献、组织承诺和权益比例的事实足以进入下一阶段。案件并未审理最终归属。",
+          "evaluation": "该裁定提醒开源项目保存治理文件和贡献协议，同时避免把“驳回动议失败”误读为“实体请求成立”。",
+          "boundary": "证据开示后若无法证明双方意思一致、对价或不当得利要件，法院仍可依简易判决或其他程序驳回；合同准据法与组织实体结构也会影响结果。"
+        }
+      }
+    ],
+    "OS-US-18": [
+      {
+        "lawId": "LAW-US-COPYRIGHT-106",
+        "applicationType": "权利基础：训练数据、模型与具体复制行为",
+        "judgeApplication": "Andersen 案在驳回动议阶段以第106条所列复制、改编和发行权为框架，审查原告是否指出具体作品、被复制内容及被告行为。法院允许部分直接和间接侵权主张继续，同时驳回未满足具体性或法律要件的请求。",
+        "judgeInterpretation": "版权请求不能只描述“模型接触了大量作品”。原告须把具体作品与训练、模型存储、权重提供或生成输出连接起来；开源发布则要求进一步区分模型提供者和下游部署者的行为。",
+        "locator": "Andersen v. Stability AI Ltd., 744 F. Supp. 3d 956 (N.D. Cal. 2024)，驳回动议命令关于第106条、训练数据和生成输出的论证。",
+        "analysis": {
+          "doctrine": "复制权、改编权和发行权分别对应不同受控行为。生成模型的训练阶段、模型提供阶段和输出阶段可能涉及不同主体与对象，应按证据拆分。",
+          "framework": "先固定原告作品和涉案模型版本，再证明训练数据副本、模型内可识别表达、输出与原作的实质相似，随后识别行为主体、许可和合理使用抗辩。",
+          "caseMapping": "Stable Diffusion 至少部分开源，代码和权重可被多方下载部署；原告需说明训练数据的来源和复制，以及具体输出是否能归责于被告。",
+          "evaluation": "该路径防止把模型开放等同于训练侵权或完全免责。部分请求继续审理说明技术事实和主体关系仍需进一步证明。",
+          "boundary": "若原告无法证明具体作品进入训练或模型输出与作品实质相同，请求可能失败；若模型提供者诱导下游侵权或控制输出服务，间接责任范围可能扩大。"
+        }
+      }
+    ],
+    "OS-US-19": [
+      {
+        "lawId": "LAW-US-VA-UTSA-336",
+        "applicationType": "要件审查：公开漏洞数据的秘密性与独立价值",
+        "judgeApplication": "第四巡回法院按第59.1-336条检验 RBS 主张的75项 VulnDB 信息是否同时满足非普遍知悉、不能通过正当方式轻易取得、因保密而具有独立经济价值，并受到合理保密措施保护。",
+        "judgeInterpretation": "从公开来源收集并整理需要劳动，但劳动本身不等于商业秘密。RBS 未证明被选中的具体记录因秘密性而独立于公开漏洞事实产生价值，因此不能以数据库整体投入替代逐项要件。",
+        "locator": "Synopsys, Inc. v. Risk Based Security, Inc., 70 F.4th 759 (4th Cir. 2023)，判决书关于弗吉尼亚统一商业秘密法及75项信息经济价值的论证。",
+        "analysis": {
+          "doctrine": "商业秘密保护秘密且具有独立经济价值的信息，并通过合理保密维持竞争优势；它不保护公开事实或仅由汇编劳动产生的抽象价值。",
+          "framework": "先界定具体信息单元，再识别公开来源与正当获取途径，证明秘密性和独立经济价值，审查保密措施，最后区分商业秘密、版权、合同和访问控制路径。",
+          "caseMapping": "VulnDB 包含漏洞编号、描述、评分和分类等字段，来源于公开公告与研究材料。法院要求 RBS 说明75项记录为何超出来源信息，而非仅证明汇编和整理投入。",
+          "evaluation": "该案为开放漏洞数据提供了清晰边界：标准化与人工核验可形成有价值产品，但欲获得商业秘密保护仍须证明法定要件。",
+          "boundary": "未公开的利用代码、修复方案、客户映射或专有评级方法可能满足要件；合法合同和访问许可也可保护数据库使用，但不能把所有公开事实重新私有化。"
+        }
+      }
+    ],
+    "OS-US-20": [
+      {
+        "lawId": "LAW-OPEN-GPLV2",
+        "applicationType": "许可履行：完整对应源代码与第三方受益人",
+        "judgeApplication": "SFC以Vizio电视购买者及GPLv2第三方受益人身份，请求Vizio提供Linux及其他互惠许可软件用于生成设备二进制的完整对应源代码。法院在2025-12-04 tentative ruling中，就特定电视型号的源代码合同义务初步倾向SFC，但没有同样支持一般购买者和更广泛第三方受益人的全部主张。",
+        "judgeInterpretation": "GPLv2第2(b)条要求分发包含或衍生自受许可程序的整体作品时，按许可证向接收者授予相应权利。购买者能否直接请求履行，须结合具体型号、GPLv2第3条所要求的源代码交付方式、合同受益人规则及法院最终命令判断；tentative ruling不是终局认定。",
+        "locator": "Software Freedom Conservancy v. Vizio, Inc., No. 30-2021-01226723-CU-BC-CJC (Orange County Super. Ct.), 2025-12-04 tentative ruling；第一次修订诉状（2024-01-10）。",
+        "analysis": {
+          "doctrine": "GPLv2以著作权许可条件控制复制和分发，并要求向接收者提供源代码或符合规定的源代码要约。互惠义务与第三方受益人请求权可以相关，但主体资格、适用型号和具体交付方式仍须分别证明。",
+          "framework": "先固定电视型号、固件版本和所含GPL/LGPL组件，再核对Vizio分发二进制时采用的源代码提供方式，随后判断SFC作为购买者或第三方受益人是否有权请求履行，最后审查修改、构建和重装所需材料是否完整。",
+          "caseMapping": "SFC购买Vizio电视后请求完整对应源代码，Vizio拒绝；修订诉状把请求集中于涉案Linux及相关组件。电视追踪观看习惯并用于定向广告，说明设备固件控制与数据处理发生在同一产品，但不能把数据利用直接替代GPL源代码要件。",
+          "evaluation": "本案把智能电视源代码义务从抽象许可文本转化为可操作的消费者设备控制问题。tentative ruling对特定型号义务的初步倾向与对第三方受益人范围的保留，说明应避免把阶段性意见写成全案终局违约。",
+          "boundary": "若Vizio对具体型号已按GPLv2提供合规源代码，或SFC对某型号不具备可执行请求权，相关请求可能缩小。观看数据主张还须依隐私法要件和具体处理事实另行证明；截至2026-02-27案件仍在审理。"
+        }
+      }
+    ],
+    "OS-DE-01": [
+      {
+        "lawId": "LAW-OPEN-GPLV2",
+        "applicationType": "许可效力：嵌入式NAS的源代码执行",
+        "judgeApplication": "法兰克福地方法院审查D-Link销售含Linux及其他GPL软件的DSM-G600 NAS设备时，是否遵守GPL关于完整对应源代码及许可材料的要求。法院支持gpl-violations.org的核心主张，确认GPL在德国法下的效力，并判令补偿部分测试购买、重新设计和法律费用。",
+        "judgeInterpretation": "GPLv2第2(b)条将源代码和同许可证授权作为分发衍生整体作品的条件。嵌入式设备以固件形式分发GPL程序，并不因载体是硬件而免除义务；公开公告还表明D-Link可上诉，故应把该裁判作为重要一审先例而非未受质疑的终审结论。",
+        "locator": "Harald Welte / gpl-violations.org v. D-Link Germany GmbH, 2-06 O 224/06 (Landgericht Frankfurt am Main, 2006-09-06)；gpl-violations.org判决公告及译本说明。",
+        "analysis": {
+          "doctrine": "GPL的复制、修改和分发授权附有条件。设备制造商分发包含GPL程序的固件时，须向接收者提供完整对应源代码、构建材料及许可证信息；违反条件可能同时产生停止侵害和费用责任。",
+          "framework": "先识别NAS固件中的GPL程序及修改，再还原二进制分发链，核对源代码交付和许可证文本，随后判断停止侵害及执法费用，最后标记上诉状态对先例效力的影响。",
+          "caseMapping": "DSM-G600以Linux为基础并承担网络数据存储功能。争议直接落在固件所含GPL软件的源代码和许可履行，数据设备属性解释了开源条件为何影响产品功能、更新控制与企业供应链。",
+          "evaluation": "该案是嵌入式设备GPL执行的里程碑：法院没有因产品以硬件销售、代码嵌入固件而否认许可效力，并把源代码权利与执法成本纳入民事责任。",
+          "boundary": "独立程序、聚合作品、不同GPL版本及具体源代码完整性仍需依技术证据判断。公开公告未显示D-Link上诉后的终局，因此后续引用应保留程序状态限定。"
+        }
+      }
+    ],
+    "OS-DE-02": [
+      {
+        "lawId": "LAW-OPEN-GPLV2",
+        "applicationType": "临时救济：隐匿GPL使用的停止分销",
+        "judgeApplication": "慕尼黑第一地方法院根据gpl-violations.org申请，就Fortinet在FortiOS中使用Linux及其他GPL软件、未提供完整源代码和许可文本并技术性隐藏使用的情况，发布临时禁令，要求相关产品符合GPL条件前停止分销。",
+        "judgeInterpretation": "GPLv2要求向接收二进制的下游提供完整对应源代码及许可证材料。该案表明，技术封闭或密码学保护不能消除嵌入式分发中的许可义务；但临时禁令只证明法院认为需要即时保护，并不等于实体审理已终局确认全部责任。",
+        "locator": "gpl-violations.org v. Fortinet UK Ltd. (Landgericht München I, temporary injunction, 2005-04-14)；gpl-violations.org 2005-04-14官方公告。",
+        "analysis": {
+          "doctrine": "临时救济评价请求的表面充分性、紧迫性和不可回复损害。安全设备制造商分发含GPL程序的固件时，若拒绝源代码并隐藏组件，可能触发停止侵害；实体损害与责任仍须后续审理。",
+          "framework": "先核验固件中Linux及其他GPL组件，再分析二进制分发和源代码提供方式，随后评价技术隐藏行为，最后区分临时禁令、实体判决和最终赔偿。",
+          "caseMapping": "FortiGate与FortiWiFi处理网络流量和企业数据，设备固件中包含Linux内核等GPL软件。项目方称Fortinet以技术方式隐藏该使用，法院遂在庭外停止通知未解决后发布临时禁令。",
+          "evaluation": "该案将开源合规、安全设备的透明性和网络数据处理风险连接到同一供应链场景。它是最早期公开的嵌入式GPL临时禁令之一，对后续NAS、路由器和安全设备案件具有示范意义。",
+          "boundary": "公开材料未载明案号、完整答辩及后续实体结论，不能据此确认最终赔偿或所有产品型号的终局责任。安全保护、商业秘密和GPL披露义务应通过技术隔离与合规流程协调。"
+        }
+      }
+    ]
+  }
+}

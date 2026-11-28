@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lawful-basis",
+    "name": "个人信息处理的合法性基础",
+    "description": "处理个人信息是否具有同意、合同必需、法定义务或公共利益等正当基础，以及目的与手段之间是否成比例。",
+    "order": 1
+  },
+  {
+    "id": "consent-transparency",
+    "name": "告知、同意与透明度",
+    "description": "处理规则是否清晰可理解，同意是否自愿、明确、可撤回，查阅复制和删除等权利是否有可用入口。",
+    "order": 2
+  },
+  {
+    "id": "sensitive-children",
+    "name": "敏感个人信息与儿童保护",
+    "description": "人脸、生物识别、健康、行踪和儿童信息等高风险管理规则及其特殊保护措施。",
+    "order": 3
+  },
+  {
+    "id": "data-security",
+    "name": "数据安全与泄露应对",
+    "description": "数据分类分级、全流程安全管理、泄露举证与个人信息侵权损害赔偿。",
+    "order": 4
+  },
+  {
+    "id": "platform-responsibility",
+    "name": "平台责任与在线争议",
+    "description": "平台知道侵权、接到通知、协助消费者维权及处置平台内经营风险时的义务边界。",
+    "order": 5
+  },
+  {
+    "id": "algorithm-ai",
+    "name": "自动化决策与人工智能",
+    "description": "用户画像、算法推荐、生成式人工智能服务和虚拟形象中的透明、公平与注意义务。",
+    "order": 6
+  },
+  {
+    "id": "data-competition",
+    "name": "数据竞争与商业秘密",
+    "description": "数据抓取、数据产品、平台数据集合、商业秘密和网络不正当竞争规则。",
+    "order": 7
+  },
+  {
+    "id": "open-source-software",
+    "name": "开源与软件知识产权",
+    "description": "GPL等开源许可条件、软件源代码保护、接口表达及人工智能生成内容的知识产权问题。",
+    "order": 8
+  },
+  {
+    "id": "consumer-digital",
+    "name": "消费者数字权益",
+    "description": "消费者个人信息、评价监督、自主选择、智能终端商业推广和网络消费治理。",
+    "order": 9
+  },
+  {
+    "id": "digital-administration",
+    "name": "政府信息公开与数字行政",
+    "description": "政府数据的公开、隐私区分处理、行政程序电子证据和平台经营活动监管。",
+    "order": 10
+  },
+  {
+    "id": "data-crime",
+    "name": "数据犯罪与系统安全",
+    "description": "侵犯公民个人信息、非法获取计算机数据、非法控制和供应链木马等刑事规则。",
+    "order": 11
+  },
+  {
+    "id": "foreign-data",
+    "name": "域外数据、隐私与软件规则",
+    "description": "欧盟数据保护与跨境传输、美国隐私与软件版权、英国数据保护救济和域外判例规则。",
+    "order": 12
+  }
+]

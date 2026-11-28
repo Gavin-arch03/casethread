@@ -1,0 +1,578 @@
+import type { CaseRecord } from "../types";
+import { normalizeOpenSourceCases } from "./openSource";
+
+export const illustrativeNotice =
+  "以下条目为案例库界面与研究结构示例，不对应已核验的真实裁判文书。";
+
+export const cases: CaseRecord[] = normalizeOpenSourceCases([
+  {
+    id: "CN-PI-001",
+    title: "平台处理个人信息时，“知情同意”如何被证明？",
+    shortTitle: "知情同意的证明边界",
+    jurisdiction: "中国大陆",
+    language: "中文",
+    caseType: "民事",
+    topics: ["个人信息", "隐私", "数据"],
+    court: "示例中级人民法院",
+    decisionDate: "2025-11-18",
+    proceduralStage: "二审",
+    sourceStatus: "示例条目 · 未绑定裁判文书",
+    wordVersion: "案例集 2026.10 / 已校验四段正文",
+    summary:
+      "信息主体主张平台未就设备信息与画像数据的处理取得有效同意。案件的核心并非是否点击过同意按钮，而是平台能否证明用户对处理目的、方式和范围形成充分知情。",
+    roles: [
+      {
+        role: "原告 / 上诉人",
+        party: "用户甲",
+        claim: "请求确认个人信息处理行为侵害其个人信息权益，并要求停止处理、删除相关信息和赔偿损失。",
+        grounds: [
+          "平台未充分披露画像与设备权限的实际用途",
+          "同意页面与实际处理范围不一致",
+          "处理者未证明同意系真实、充分作出",
+        ],
+      },
+      {
+        role: "被告 / 被上诉人",
+        party: "某科技公司",
+        claim: "请求驳回全部诉讼请求。",
+        grounds: [
+          "用户已通过弹窗点击同意",
+          "隐私政策已披露必要处理场景",
+          "后台日志足以证明同意行为存在",
+        ],
+      },
+    ],
+    issues: [
+      "点击同意按钮能否独立证明信息主体形成充分知情？",
+      "告知内容与实际处理目的不一致时，举证责任如何分配？",
+      "部分信息用于安全风控时，能否被概括纳入同意范围？",
+    ],
+    holding:
+      "平台提交的日志能够证明用户作出点击行为，但不足以证明用户实际看到的告知范围与后台处理范围一致。对超出必要范围的信息处理，平台承担举证不能的不利后果。",
+    judgeReasoning: [
+      "法院将“同意行为”与“有效同意”区分：前者是事实动作，后者还要求告知充分、选择真实、范围明确。",
+      "日志仅记录勾选结果，没有保存页面版本与具体提示内容，导致无法还原用户作出选择时的信息环境。",
+      "安全风控并非当然覆盖全部处理场景。处理者应说明具体目的、必要数据项及保存期限，不能以概括条款扩张处理边界。",
+    ],
+    insight: {
+      conclusion:
+        "本案最值得复用的并非结论本身，而是法院拆解“知情—同意—可证明性”三层结构的路径。",
+      transferableMethod:
+        "遇到平台合规案件，先画处理活动链，再逐项核对告知文本、用户操作记录与后端实际处理行为能否相互闭环。",
+      openQuestion:
+        "如果平台采用分层告知与动态授权，证据评价是否应当随界面交互复杂度而变化？",
+    },
+    legalNorms: [],
+    evidence: {
+      nodes: [
+        {
+          id: "E1",
+          title: "隐私政策弹窗版本",
+          category: "电子数据",
+          status: "部分采信",
+          proves: "用户作出选择时可接触到的告知内容",
+          finding: "缺少与操作时间对应的版本快照，证明力受限。",
+          citation: "示例判决书 § 18",
+          summary:
+            "页面截图能够证明存在告知界面，但无法确定用户当时实际看到的是哪一个文本版本。",
+          x: 8,
+          y: 18,
+        },
+        {
+          id: "E2",
+          title: "用户点击日志",
+          category: "电子数据",
+          status: "采信",
+          proves: "同意行为是否发生",
+          finding: "可证明点击动作，但无法证明充分知情。",
+          citation: "示例判决书 § 22",
+          summary:
+            "日志记录了时间、设备与勾选结果，没有记录展示给用户的文本内容。",
+          x: 31,
+          y: 18,
+        },
+        {
+          id: "E3",
+          title: "权限调用时序",
+          category: "电子数据",
+          status: "采信",
+          proves: "实际处理范围",
+          finding: "部分调用超出隐私政策所描述的必要场景。",
+          citation: "示例判决书 § 27",
+          summary:
+            "后台时序显示画像相关权限在用户关闭个性化推荐后仍被持续调用。",
+          x: 54,
+          y: 18,
+        },
+        {
+          id: "E4",
+          title: "产品目的说明",
+          category: "书证",
+          status: "未采信",
+          proves: "处理目的的必要性",
+          finding: "事后说明不能替代用户作出选择时的告知。",
+          citation: "示例判决书 § 31",
+          summary:
+            "诉讼中补充的产品目的说明与上线时的告知文本并不一致。",
+          x: 77,
+          y: 18,
+        },
+        {
+          id: "E5",
+          title: "争议焦点：有效同意",
+          category: "当事人陈述",
+          status: "争点",
+          proves: "证据是否形成完整闭环",
+          finding: "告知文本、点击日志与处理行为未能形成同一时点的对应。",
+          citation: "示例判决书 § 34",
+          summary:
+            "该争点连接全部证据，并决定平台是否承担举证不能的后果。",
+          x: 42,
+          y: 74,
+        },
+      ],
+      edges: [
+        { from: "E1", to: "E5", label: "说明范围" },
+        { from: "E2", to: "E5", label: "证明动作" },
+        { from: "E3", to: "E5", label: "对照行为" },
+        { from: "E4", to: "E5", label: "解释目的" },
+      ],
+    },
+    relations: {
+      nodes: [
+        {
+          id: "R1",
+          type: "主体",
+          title: "用户甲",
+          description: "个人信息主体",
+          x: 8,
+          y: 18,
+        },
+        {
+          id: "R2",
+          type: "主体",
+          title: "某科技公司",
+          description: "个人信息处理者",
+          x: 68,
+          y: 18,
+        },
+        {
+          id: "R3",
+          type: "权利义务",
+          title: "告知与同意",
+          description: "处理者负有告知义务，用户拥有知情与选择权",
+          x: 38,
+          y: 45,
+        },
+        {
+          id: "R4",
+          type: "法律依据",
+          title: "个人信息保护规范",
+          description: "合法、正当、必要与诚信原则",
+          x: 8,
+          y: 72,
+        },
+        {
+          id: "R5",
+          type: "争议焦点",
+          title: "有效同意是否成立",
+          description: "告知内容与实际处理范围能否对应",
+          x: 38,
+          y: 72,
+        },
+        {
+          id: "R6",
+          type: "裁判结论",
+          title: "超出必要范围处理",
+          description: "处理者承担举证不能的后果",
+          x: 68,
+          y: 72,
+        },
+      ],
+      edges: [
+        { from: "R1", to: "R3", label: "知情与选择" },
+        { from: "R2", to: "R3", label: "告知义务" },
+        { from: "R3", to: "R5", label: "评价" },
+        { from: "R4", to: "R5", label: "适用" },
+        { from: "R5", to: "R6", label: "导出" },
+      ],
+    },
+  },
+  {
+    id: "CN-ADMIN-002",
+    title: "个人信息保护行政监管中的责令改正",
+    shortTitle: "责令改正的必要性审查",
+    jurisdiction: "中国大陆",
+    language: "中文",
+    caseType: "行政",
+    topics: ["个人信息", "数据"],
+    court: "示例基层人民法院",
+    decisionDate: "2025-08-06",
+    proceduralStage: "一审",
+    sourceStatus: "示例条目 · 用于展示行政案件角色结构",
+    wordVersion: "案例集 2026.10 / 行政模板",
+    summary:
+      "企业认为监管机关责令其改正个人信息处理规则的决定过宽。争议集中于监管措施与已查明风险之间是否具有对应关系。",
+    roles: [
+      {
+        role: "原告",
+        party: "某数据服务企业",
+        claim: "请求撤销责令改正决定中超出必要限度的部分。",
+        grounds: ["风险已通过临时措施控制", "整改范围缺少明确期限与边界"],
+      },
+      {
+        role: "被告",
+        party: "示例监管机关",
+        claim: "请求维持被诉行政行为。",
+        grounds: ["企业处理规则存在持续风险", "责令改正符合法定程序"],
+      },
+    ],
+    issues: ["责令改正的内容是否明确", "监管措施是否与风险程度相适应"],
+    holding: "被诉决定主体与程序合法，但部分整改要求缺少可执行边界。",
+    judgeReasoning: [
+      "行政措施需要同时满足合法性、明确性与比例要求。",
+      "已控制的风险不能当然证明进一步限制继续必要。",
+    ],
+    insight: {
+      conclusion: "行政案件的关键不是谁主张成立，而是措施与法定目的之间是否保持可审查的比例关系。",
+      transferableMethod: "把监管目标、已查明风险、临时措施与最终决定按时间轴排列，检验每一步是否相称。",
+      openQuestion: "对算法型持续性风险，责令改正的期限应如何动态调整？",
+    },
+    legalNorms: [],
+    evidence: {
+      nodes: [
+        {
+          id: "A1",
+          title: "现场检查记录",
+          category: "书证",
+          status: "采信",
+          proves: "风险事实",
+          finding: "确认处理规则存在缺失。",
+          citation: "示例材料 § 6",
+          summary: "记录反映检查时点的流程与规则状态。",
+          x: 14,
+          y: 18,
+        },
+        {
+          id: "A2",
+          title: "临时处置措施",
+          category: "书证",
+          status: "采信",
+          proves: "风险是否已控制",
+          finding: "部分高风险处理已暂停。",
+          citation: "示例材料 § 12",
+          summary: "措施可以减少即时风险，但不当然替代整改。",
+          x: 44,
+          y: 18,
+        },
+        {
+          id: "A3",
+          title: "责令改正决定",
+          category: "书证",
+          status: "部分采信",
+          proves: "措施边界与比例",
+          finding: "部分要求缺少明确完成标准。",
+          citation: "示例材料 § 21",
+          summary: "决定书是审查行政行为边界的核心对象。",
+          x: 74,
+          y: 18,
+        },
+      ],
+      edges: [
+        { from: "A1", to: "A3", label: "事实基础" },
+        { from: "A2", to: "A3", label: "必要性检验" },
+      ],
+    },
+    relations: {
+      nodes: [
+        { id: "A4", type: "主体", title: "监管机关", description: "行政职权主体", x: 8, y: 18 },
+        { id: "A5", type: "主体", title: "数据企业", description: "行政相对人", x: 68, y: 18 },
+        { id: "A6", type: "权利义务", title: "监管与救济", description: "依法履职与程序保障", x: 38, y: 44 },
+        { id: "A7", type: "争议焦点", title: "比例原则", description: "风险与措施是否相称", x: 38, y: 72 },
+        { id: "A8", type: "裁判结论", title: "部分撤销", description: "保留合法部分并限缩过度要求", x: 68, y: 72 },
+      ],
+      edges: [
+        { from: "A4", to: "A6", label: "职权" },
+        { from: "A5", to: "A6", label: "相对人" },
+        { from: "A6", to: "A7", label: "审查" },
+        { from: "A7", to: "A8", label: "评价" },
+      ],
+    },
+  },
+  {
+    id: "CN-CRIM-003",
+    title: "非法获取计算机信息系统数据罪的证据边界",
+    shortTitle: "数据获取行为的刑事边界",
+    jurisdiction: "中国大陆",
+    language: "中文",
+    caseType: "刑事",
+    topics: ["数据"],
+    court: "示例中级人民法院",
+    decisionDate: "2024-12-11",
+    proceduralStage: "二审",
+    sourceStatus: "示例条目 · 用于展示刑事案件角色结构",
+    wordVersion: "案例集 2026.10 / 刑事模板",
+    summary:
+      "案件涉及技术抓取行为是否突破访问权限以及电子数据能否证明数据内容与数量。",
+    roles: [
+      {
+        role: "被告人",
+        party: "技术开发者乙",
+        claim: "否认可罚性，主张访问行为处于公开接口许可范围内。",
+        grounds: ["接口未设置身份验证", "数据用于研究分析"],
+      },
+      {
+        role: "公诉机关",
+        party: "示例检察机关",
+        claim: "请求认定构成非法获取计算机信息系统数据罪。",
+        grounds: ["绕过频率控制", "批量获取非公开字段"],
+      },
+    ],
+    issues: ["访问权限边界如何认定", "电子数据完整性是否足以支持数量认定"],
+    holding: "现有证据能够证明绕过技术措施，但数据数量与内容同一性证明不足。",
+    judgeReasoning: [
+      "公开可访问不等于没有权限边界，技术措施是判断的重要但非唯一因素。",
+      "电子数据提取过程需保持完整性与可复核性。",
+    ],
+    insight: {
+      conclusion: "技术抓取案件的评价需要把接口规则、技术措施、数据属性与行为后果分别证明。",
+      transferableMethod: "以访问控制链与数据流链双线核查，避免只根据抓取数量推定违法性。",
+      openQuestion: "公开接口的限流措施在何种强度下可构成刑法意义上的访问控制？",
+    },
+    legalNorms: [],
+    evidence: {
+      nodes: [
+        { id: "C1", title: "接口文档", category: "书证", status: "采信", proves: "许可范围", finding: "文档声明禁止批量抓取。", citation: "示例卷宗 § 9", summary: "文档证明接口使用规则。", x: 15, y: 18 },
+        { id: "C2", title: "访问控制日志", category: "电子数据", status: "采信", proves: "是否绕过限制", finding: "存在频率控制规避。", citation: "示例卷宗 § 14", summary: "日志记录异常请求频率。", x: 43, y: 18 },
+        { id: "C3", title: "数据镜像", category: "电子数据", status: "部分采信", proves: "数据数量与内容", finding: "提取过程无法完整复核。", citation: "示例卷宗 § 22", summary: "镜像缺少连续哈希记录。", x: 71, y: 18 },
+      ],
+      edges: [
+        { from: "C1", to: "C2", label: "边界" },
+        { from: "C2", to: "C3", label: "结果" },
+      ],
+    },
+    relations: {
+      nodes: [
+        { id: "C4", type: "主体", title: "技术开发者", description: "被追诉人", x: 8, y: 18 },
+        { id: "C5", type: "主体", title: "平台", description: "信息系统控制者", x: 68, y: 18 },
+        { id: "C6", type: "权利义务", title: "访问权限", description: "许可范围与技术措施", x: 38, y: 44 },
+        { id: "C7", type: "争议焦点", title: "非法获取", description: "是否绕过控制并取得数据", x: 38, y: 72 },
+        { id: "C8", type: "裁判结论", title: "部分事实不足", description: "数量与同一性未达证明标准", x: 68, y: 72 },
+      ],
+      edges: [
+        { from: "C4", to: "C6", label: "访问" },
+        { from: "C5", to: "C6", label: "控制" },
+        { from: "C6", to: "C7", label: "评价" },
+        { from: "C7", to: "C8", label: "证明" },
+      ],
+    },
+  },
+  {
+    id: "US-PRIV-004",
+    title: "设备标识符与合理隐私期待",
+    shortTitle: "设备标识符的隐私期待",
+    jurisdiction: "域外",
+    language: "英文",
+    caseType: "民事",
+    topics: ["隐私", "数据"],
+    court: "Illustrative District Court",
+    decisionDate: "2025-06-20",
+    proceduralStage: "First instance",
+    sourceStatus: "示例条目 · 用于展示英文原文与中文研究笔记",
+    wordVersion: "Casebook 2026.10 / bilingual notes",
+    summary:
+      "The dispute concerns whether persistent device identifiers and cross-site activity data can support a reasonable expectation of privacy when disclosed in a privacy notice.",
+    roles: [
+      {
+        role: "Plaintiff",
+        party: "Device user",
+        claim: "The collection created a detailed behavioral profile beyond the disclosed purpose.",
+        grounds: ["Persistent identifiers", "Cross-site correlation", "Insufficient meaningful consent"],
+      },
+      {
+        role: "Defendant",
+        party: "Analytics provider",
+        claim: "The identifiers were pseudonymous and disclosed in the privacy notice.",
+        grounds: ["Notice and choice", "No direct identity disclosure", "Industry practice"],
+      },
+    ],
+    issues: [
+      "Can pseudonymous identifiers retain a reasonable expectation of privacy?",
+      "Does cross-context correlation change the privacy assessment?",
+    ],
+    holding:
+      "Pseudonymity alone does not eliminate privacy interests when persistent identifiers permit detailed behavioral reconstruction.",
+    judgeReasoning: [
+      "The court focused on the functional identifiability of the data rather than labels used by the defendant.",
+      "The notice described collection but did not explain the cross-context profiling enabled by the identifiers.",
+    ],
+    insight: {
+      conclusion: "匿名化标签不能代替对数据可识别性与关联能力的审查。",
+      transferableMethod: "比较单一数据项与关联后数据画像，分别评价披露是否充分。",
+      openQuestion: "How should notice be designed when privacy risk emerges only from cross-context combination?",
+    },
+    legalNorms: [],
+    evidence: {
+      nodes: [
+        { id: "U1", title: "Persistent ID schema", category: "电子数据", status: "采信", proves: "Functional identifiability", finding: "IDs linked repeated sessions.", citation: "Illustrative opinion § 12", summary: "Identifier design supports long-term correlation.", x: 12, y: 18 },
+        { id: "U2", title: "Privacy notice", category: "书证", status: "部分采信", proves: "Scope of disclosure", finding: "Profiling purpose was not explained.", citation: "Illustrative opinion § 18", summary: "Notice described collection but not downstream use.", x: 40, y: 18 },
+        { id: "U3", title: "Cross-site activity table", category: "电子数据", status: "采信", proves: "Behavioral reconstruction", finding: "Data supported detailed profiling.", citation: "Illustrative opinion § 24", summary: "Correlation amplified privacy impact.", x: 68, y: 18 },
+      ],
+      edges: [
+        { from: "U1", to: "U2", label: "subject to" },
+        { from: "U2", to: "U3", label: "disclosure gap" },
+      ],
+    },
+    relations: {
+      nodes: [
+        { id: "U4", type: "主体", title: "Device user", description: "Data subject", x: 8, y: 18 },
+        { id: "U5", type: "主体", title: "Analytics provider", description: "Data controller", x: 68, y: 18 },
+        { id: "U6", type: "权利义务", title: "Notice and choice", description: "Meaningful disclosure", x: 38, y: 44 },
+        { id: "U7", type: "争议焦点", title: "Identifiability", description: "Functional privacy impact", x: 38, y: 72 },
+        { id: "U8", type: "裁判结论", title: "Privacy interest retained", description: "Pseudonymity is not dispositive", x: 68, y: 72 },
+      ],
+      edges: [
+        { from: "U4", to: "U6", label: "expectation" },
+        { from: "U5", to: "U6", label: "disclosure" },
+        { from: "U6", to: "U7", label: "evaluate" },
+        { from: "U7", to: "U8", label: "conclude" },
+      ],
+    },
+  },
+  {
+    id: "DE-DATA-002",
+    title: "数据可携带权的履行方式与第三方接口",
+    shortTitle: "可携带权的技术履行",
+    jurisdiction: "域外",
+    language: "英文",
+    caseType: "民事",
+    topics: ["个人信息", "数据"],
+    court: "Illustrative Regional Court",
+    decisionDate: "2024-09-03",
+    proceduralStage: "Appeal",
+    sourceStatus: "示例条目 · 用于展示域外数据案件",
+    wordVersion: "Casebook 2026.10 / translated notes",
+    summary:
+      "A user requested direct transmission of account data to a competing service. The court examined whether portability requires a specific machine-readable format or direct interoperability.",
+    roles: [
+      {
+        role: "Appellant",
+        party: "Service user",
+        claim: "The controller failed to provide an interoperable direct transfer.",
+        grounds: ["Commonly used format", "Competitor API available"],
+      },
+      {
+        role: "Respondent",
+        party: "Online service",
+        claim: "A downloadable structured export satisfied the obligation.",
+        grounds: ["Reasonable technical effort", "Format was machine-readable"],
+      },
+    ],
+    issues: ["What level of interoperability does portability require?", "Can a controller refuse a third-party API?"],
+    holding: "A structured export may satisfy the core obligation where direct interoperability is unsafe or technically undefined.",
+    judgeReasoning: [
+      "The court separated data access from direct transfer.",
+      "Technical feasibility must be assessed without reducing portability to a symbolic download.",
+    ],
+    insight: {
+      conclusion: "数据可携带权的核心是有效迁移，而不是单纯提供文件下载。",
+      transferableMethod: "从用户目标、数据范围、格式可读性与安全风险四层评价履行程度。",
+      openQuestion: "Direct API transfer 的行业最低互操作标准应由谁制定？",
+    },
+    legalNorms: [],
+    evidence: {
+      nodes: [
+        { id: "D1", title: "Export package", category: "电子数据", status: "采信", proves: "Format and content", finding: "Structured and readable.", citation: "Illustrative record § 8", summary: "Export included core account data.", x: 14, y: 18 },
+        { id: "D2", title: "Competitor API spec", category: "书证", status: "部分采信", proves: "Technical feasibility", finding: "No common security protocol.", citation: "Illustrative record § 15", summary: "Interoperability remained incomplete.", x: 44, y: 18 },
+        { id: "D3", title: "User transfer attempt", category: "电子数据", status: "采信", proves: "Practical effectiveness", finding: "Manual steps remained substantial.", citation: "Illustrative record § 21", summary: "Transfer was possible but burdensome.", x: 74, y: 18 },
+      ],
+      edges: [
+        { from: "D1", to: "D2", label: "compare" },
+        { from: "D2", to: "D3", label: "test" },
+      ],
+    },
+    relations: {
+      nodes: [
+        { id: "D4", type: "主体", title: "Service user", description: "Rights holder", x: 8, y: 18 },
+        { id: "D5", type: "主体", title: "Controller", description: "Data provider", x: 68, y: 18 },
+        { id: "D6", type: "权利义务", title: "Portability", description: "Structured and effective transfer", x: 38, y: 44 },
+        { id: "D7", type: "争议焦点", title: "Interoperability", description: "Technical and security limits", x: 38, y: 72 },
+        { id: "D8", type: "裁判结论", title: "Export partly sufficient", description: "Direct API not mandatory in this record", x: 68, y: 72 },
+      ],
+      edges: [
+        { from: "D4", to: "D6", label: "right" },
+        { from: "D5", to: "D6", label: "duty" },
+        { from: "D6", to: "D7", label: "scope" },
+        { from: "D7", to: "D8", label: "holding" },
+      ],
+    },
+  },
+  {
+    id: "CN-DATA-006",
+    title: "匿名化数据再利用的识别风险",
+    shortTitle: "匿名化数据的再利用",
+    jurisdiction: "中国大陆",
+    language: "中文",
+    caseType: "民事",
+    topics: ["数据", "个人信息"],
+    court: "示例互联网法院",
+    decisionDate: "2025-03-28",
+    proceduralStage: "一审",
+    sourceStatus: "示例条目 · 用于展示匿名化争议",
+    wordVersion: "案例集 2026.10 / 数据专题",
+    summary:
+      "数据集经过去标识化处理后用于模型训练。争议在于结合其他可得信息后，数据是否仍具有再识别可能性。",
+    roles: [
+      {
+        role: "原告",
+        party: "信息主体丙",
+        claim: "请求停止使用可能与其行为轨迹对应的数据。",
+        grounds: ["组合识别风险", "处理前未进行风险影响评估"],
+      },
+      {
+        role: "被告",
+        party: "模型服务商",
+        claim: "数据已去标识化，不属于个人信息。",
+        grounds: ["直接标识符已删除", "模型不输出原始记录"],
+      },
+    ],
+    issues: ["去标识化与匿名化的区别", "组合识别风险的证明方式"],
+    holding: "去除直接标识符不足以当然认定匿名化，仍需结合可得信息评估再识别风险。",
+    judgeReasoning: [
+      "匿名化是结果判断，而不是单一步骤。",
+      "数据集持有环境与外部信息可得性均影响识别风险。",
+    ],
+    insight: {
+      conclusion: "匿名化的判断必须回到数据使用场景，而不是停留在字段清单。",
+      transferableMethod: "用“数据字段—外部信息—关联路径—识别后果”四步法检查再识别风险。",
+      openQuestion: "生成式模型训练后的参数是否仍可能与特定个人形成可验证的对应关系？",
+    },
+    legalNorms: [],
+    evidence: {
+      nodes: [
+        { id: "N1", title: "字段脱敏清单", category: "书证", status: "采信", proves: "已采取的脱敏措施", finding: "直接标识符已移除。", citation: "示例判决书 § 16", summary: "说明数据处理流程，但不能独立证明匿名化结果。", x: 14, y: 18 },
+        { id: "N2", title: "行为轨迹样本", category: "电子数据", status: "部分采信", proves: "组合识别可能性", finding: "少量轨迹具有高区分度。", citation: "示例判决书 § 24", summary: "需要结合外部可得信息分析。", x: 44, y: 18 },
+        { id: "N3", title: "风险评估报告", category: "书证", status: "未采信", proves: "再识别风险是否充分评估", finding: "未覆盖外部数据组合场景。", citation: "示例判决书 § 30", summary: "报告方法与处理行为不匹配。", x: 74, y: 18 },
+      ],
+      edges: [
+        { from: "N1", to: "N2", label: "仍可关联" },
+        { from: "N2", to: "N3", label: "风险缺口" },
+      ],
+    },
+    relations: {
+      nodes: [
+        { id: "N4", type: "主体", title: "信息主体", description: "可能的再识别对象", x: 8, y: 18 },
+        { id: "N5", type: "主体", title: "模型服务商", description: "数据控制者", x: 68, y: 18 },
+        { id: "N6", type: "权利义务", title: "匿名化处理", description: "结果性与场景化判断", x: 38, y: 44 },
+        { id: "N7", type: "争议焦点", title: "再识别风险", description: "外部信息与关联路径", x: 38, y: 72 },
+        { id: "N8", type: "裁判结论", title: "未完成证明", description: "需继续履行保护义务", x: 68, y: 72 },
+      ],
+      edges: [
+        { from: "N4", to: "N6", label: "保护" },
+        { from: "N5", to: "N6", label: "处理" },
+        { from: "N6", to: "N7", label: "评价" },
+        { from: "N7", to: "N8", label: "结论" },
+      ],
+    },
+  },
+]);
